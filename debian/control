@@ -1,0 +1,36 @@
+Source: lomiri-system-settings-phone
+Priority: optional
+Maintainer: UBports Developers <devs@ubports.com>
+Build-Depends:
+    cmake,
+    cmake-extras,
+    debhelper-compat (= 12),
+    gettext,
+    liblomirisystemsettings-dev,
+    liblomirisystemsettingsprivate-dev,
+    libqt5sql5-sqlite <!nocheck>,
+    lomiri-system-settings <!nocheck>,
+    pkg-config,
+    python3:any,
+    qml-module-lomiri-components <!nocheck>,
+    qml-module-qtquick2 <!nocheck>,
+    qtbase5-dev,
+    qtbase5-private-dev <!nocheck>,
+    qtdeclarative5-dev,
+    xvfb <!nocheck>,
+Standards-Version: 4.4.1
+Section: libs
+Homepage: https://gitlab.com/ubports/core/lomiri-system-settings-phone
+Vcs-Git: https://gitlab.com/ubports/core/lomiri-system-settings-phone.git
+Vcs-Browser: https://gitlab.com/ubports/core/lomiri-system-settings-phone
+
+Package: lomiri-system-settings-phone
+Architecture: any
+Multi-Arch: same
+Depends:
+    lomiri-system-settings,
+    qml-module-lomiri-components,
+    ${shlibs:Depends},
+    ${misc:Depends},
+Description: Phone settings plugin for Lomiri system settings
+ This plugin provides the phone settings plugin to lomiri-system-settings.
