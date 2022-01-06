@@ -1,5 +1,5 @@
 Format: http://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
-Upstream-Name: ubuntu-system-settings-security-privacy
+Upstream-Name: ubuntu-system-settings-phone
 Upstream-Contact: UBports Developers <devs@ubports.com>
 Source: https://gitlab.com/ubports/core/lomiri-system-settings-phone
 
