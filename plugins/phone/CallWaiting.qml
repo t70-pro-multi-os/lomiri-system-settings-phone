@@ -23,12 +23,13 @@ import SystemSettings 1.0
 import Lomiri.Components 1.3
 import Lomiri.Components.ListItems 1.3 as ListItem
 import MeeGo.QOfono 0.2
+import "i18nd.js" as I18nd
 
 ItemPage {
     objectName: "callWaitingPage"
     title: headerTitle
     property var sim
-    property string headerTitle: i18n.tr("Call waiting")
+    property string headerTitle: I18nd.tr("Call waiting")
     property bool attached: sim.netReg.status === "registered" || sim.netReg.status === "roaming"
 
     OfonoCallSettings {
@@ -83,7 +84,7 @@ ItemPage {
 
         ListItem.Standard {
             id: callWaitingItem
-            text: i18n.tr("Call waiting")
+            text: I18nd.tr("Call waiting")
             control: callWaitingIndicator.running ?
                      callWaitingIndicator : callWaitingSwitch
         }
@@ -98,7 +99,7 @@ ItemPage {
                     verticalCenter: parent.verticalCenter
                 }
 
-                text: i18n.tr("Lets you answer or start a new call while on another call, and switch between them")
+                text: I18nd.tr("Lets you answer or start a new call while on another call, and switch between them")
                 horizontalAlignment: Text.AlignHCenter
                 wrapMode: Text.WordWrap
             }

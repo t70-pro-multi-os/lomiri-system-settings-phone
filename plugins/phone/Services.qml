@@ -22,6 +22,7 @@ import QtQuick 2.4
 import SystemSettings 1.0
 import Lomiri.Components 1.3
 import Lomiri.Components.ListItems 1.3 as ListItem
+import "i18nd.js" as I18nd
 
 ItemPage {
     id: root
@@ -33,7 +34,7 @@ ItemPage {
     property var names: []
 
     // TRANSLATORS: %1 is the name of the (network) carrier
-    property string headerTitle: i18n.tr("%1 Services").arg(carrierString)
+    property string headerTitle: I18nd.tr("%1 Services").arg(carrierString)
 
 
     Component.onCompleted: {

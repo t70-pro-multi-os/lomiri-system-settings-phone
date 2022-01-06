@@ -16,6 +16,7 @@ set(QML_SOURCES
     callForwardingUtils.js
     dateUtils.js
     sims.js
+    i18nd.js
 )
 
 # We need a dummy target so the QML files show up in Qt Creator

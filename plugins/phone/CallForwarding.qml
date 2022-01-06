@@ -36,13 +36,14 @@ import Lomiri.Components.Popups 1.3
 import Lomiri.Components.Themes.Ambiance 0.1
 import Lomiri.Content 1.3
 import "callForwardingUtils.js" as Utils
+import "i18nd.js" as I18nd
 
 ItemPage {
     id: page
     objectName: "callForwardingPage"
     title: headerTitle
     property var sim
-    property string headerTitle: i18n.tr("Call forwarding")
+    property string headerTitle: I18nd.tr("Call forwarding")
     property QtObject editing: null
     property QtObject activeItem: null
     property var activeTransfer
@@ -128,7 +129,7 @@ ItemPage {
                 anchors { left: parent.left; right: parent.right }
                 rule: "voiceUnconditional"
                 callForwarding: callForwarding
-                text: i18n.tr("Forward every incoming call")
+                text: I18nd.tr("Forward every incoming call")
                 onEnteredEditMode: {page.editing = fwdAll; Utils.show(field)}
                 onLeftEditMode: page.editing = null
             }
@@ -143,7 +144,7 @@ ItemPage {
                 fontSize: "small"
                 horizontalAlignment: Text.AlignHCenter
                 verticalAlignment: Text.AlignVCenter
-                text: i18n.tr("Redirects all phone calls to another number.")
+                text: I18nd.tr("Redirects all phone calls to another number.")
                 opacity: 0.8
             }
 
@@ -155,7 +156,7 @@ ItemPage {
                 width: parent.width
                 wrapMode: Text.WordWrap
                 visible: false
-                text: i18n.tr("Call forwarding status can’t be checked " +
+                text: I18nd.tr("Call forwarding status can’t be checked " +
                               "now. Try again later.")
                 color: theme.palette.normal.negative
                 horizontalAlignment: Text.AlignHCenter
@@ -163,7 +164,7 @@ ItemPage {
 
             SettingsItemTitle {
                 id: fwdSomeTitle
-                text: i18n.tr("Forward incoming calls when:")
+                text: I18nd.tr("Forward incoming calls when:")
             }
 
             CallForwardItem {
@@ -172,7 +173,7 @@ ItemPage {
                 anchors { left: parent.left; right: parent.right }
                 callForwarding: callForwarding
                 rule: "voiceBusy"
-                text: i18n.tr("I’m on another call")
+                text: I18nd.tr("I’m on another call")
                 onEnteredEditMode: {page.editing = fwdBusy; Utils.show(field)}
                 onLeftEditMode: page.editing = null
             }
@@ -183,7 +184,7 @@ ItemPage {
                 anchors { left: parent.left; right: parent.right }
                 callForwarding: callForwarding
                 rule: "voiceNoReply"
-                text: i18n.tr("I don’t answer")
+                text: I18nd.tr("I don’t answer")
                 onEnteredEditMode: {page.editing = fwdLost; Utils.show(field)}
                 onLeftEditMode: page.editing = null
             }
@@ -194,7 +195,7 @@ ItemPage {
                 anchors { left: parent.left; right: parent.right }
                 callForwarding: callForwarding
                 rule: "voiceNotReachable"
-                text: i18n.tr("My phone is unreachable")
+                text: I18nd.tr("My phone is unreachable")
                 onEnteredEditMode: {
                     page.editing = fwdUnreachable;
                     Utils.show(field);
@@ -224,7 +225,7 @@ ItemPage {
             }
             activeFocusOnPress: false
             enabled: editing && !editing.busy
-            text: i18n.tr("Contacts…")
+            text: I18nd.tr("Contacts…")
             onClicked: page.activeTransfer = contactPicker.request()
         }
 
@@ -237,7 +238,7 @@ ItemPage {
                 verticalCenter: parent.verticalCenter
             }
             enabled: editing && !editing.busy
-            text: i18n.tr("Cancel")
+            text: I18nd.tr("Cancel")
             onClicked: editing.cancel()
         }
 
@@ -250,7 +251,7 @@ ItemPage {
                 verticalCenter: parent.verticalCenter
             }
             enabled: editing && !editing.busy && editing.field.text
-            text: i18n.tr("Set")
+            text: I18nd.tr("Set")
             activeFocusOnPress: false
             onClicked: editing.save()
         }
@@ -271,7 +272,7 @@ ItemPage {
         Dialog {
             id: dialog
             property var contact
-            title: i18n.tr("Please select a phone number")
+            title: I18nd.tr("Please select a phone number")
 
             ListItem.ItemSelector {
                 anchors {
@@ -280,7 +281,7 @@ ItemPage {
                 }
                 activeFocusOnPress: false
                 expanded: true
-                text: i18n.tr("Numbers")
+                text: I18nd.tr("Numbers")
                 model: contact.phoneNumbers
                 selectedIndex: -1
                 delegate: OptionSelectorDelegate {
@@ -299,10 +300,10 @@ ItemPage {
         id: hadNoNumberDialog
         Dialog {
             id: dialog
-            title: i18n.tr("Could not forward to this contact")
-            text: i18n.tr("Contact not associated with any phone number.")
+            title: I18nd.tr("Could not forward to this contact")
+            text: I18nd.tr("Contact not associated with any phone number.")
             Button {
-                text: i18n.tr("OK")
+                text: I18nd.tr("OK")
                 activeFocusOnPress: false
                 onClicked: PopupUtils.close(dialog)
             }
@@ -379,11 +380,11 @@ ItemPage {
             }
 
             if (voiceUnconditional) {
-                 val = i18n.tr("All calls");
+                 val = I18nd.tr("All calls");
             } else if (voiceBusy || voiceNoReply || voiceNotReachable) {
-                val = i18n.tr("Some calls")
+                val = I18nd.tr("Some calls")
             } else {
-                val = i18n.tr("Off")
+                val = I18nd.tr("Off")
             }
             sim.setCallForwardingSummary(val);
         }

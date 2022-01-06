@@ -24,6 +24,7 @@ import Lomiri.Components.ListItems 1.3 as ListItem
 import Lomiri.Components.Themes.Ambiance 0.1
 import MeeGo.QOfono 0.2
 import "callForwardingUtils.js" as Utils
+import "i18nd.js" as I18nd
 
 Column {
     id: item
@@ -154,7 +155,7 @@ Column {
         visible: false
         height: visible ? units.gu(6) : 0
         /* TRANSLATORS: This string will be truncated on smaller displays. */
-        text: i18n.tr("Forward to")
+        text: I18nd.tr("Forward to")
         control: TextField {
             id: field
             objectName: "field_" + rule
@@ -168,7 +169,7 @@ Column {
             maximumLength: 20
             focus: true
             cursorVisible: text === "" || text !== callForwarding[rule]
-            placeholderText: i18n.tr("Enter a number")
+            placeholderText: I18nd.tr("Enter a number")
             style: TextFieldStyle {
                 overlaySpacing: units.gu(0.5)
                 frameSpacing: 0
@@ -199,7 +200,7 @@ Column {
         objectName: "current_" + rule
         visible: value
         /* TRANSLATORS: This string will be truncated on smaller displays. */
-        text: i18n.tr("Forward to")
+        text: I18nd.tr("Forward to")
         value: callForwarding[rule]
         onClicked: d._editing = true
     }
@@ -215,7 +216,7 @@ Column {
         horizontalAlignment: Text.AlignHCenter
         verticalAlignment: Text.AlignVCenter
         color: theme.palette.normal.negative
-        text: i18n.tr("Call forwarding can’t be changed right now.")
+        text: I18nd.tr("Call forwarding can’t be changed right now.")
     }
 
     ActivityIndicator {
