@@ -16,6 +16,8 @@
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
 
+.import "i18nd.js" as I18nd
+
 function areSameDay(date1, date2) {
     return date1.getFullYear() == date2.getFullYear()
         && date1.getMonth() == date2.getMonth()
@@ -38,9 +40,9 @@ function friendlyDay(timestamp) {
     var yesterday = new Date();
     yesterday.setDate(today.getDate()-1);
     if (areSameDay(today, date)) {
-        return i18n.tr("Today");
+        return I18nd.tr("Today");
     } else if (areSameDay(yesterday, date)) {
-        return i18n.tr("Yesterday");
+        return I18nd.tr("Yesterday");
     } else {
         return Qt.formatDate(date, Qt.DefaultLocaleShortDate);
     }
@@ -58,11 +60,11 @@ function formatFriendlyCallDuration(duration) {
     var seconds = parseInt(Qt.formatTime(duration, "ss"));
 
     if (hours > 0) {
-        text = i18n.tr("%1 hour", "%1 hours", hours).arg(hours)
+        text = I18nd.tr("%1 hour", "%1 hours", hours).arg(hours)
     } else if (minutes > 0) {
-        text = i18n.tr("%1 min", "%1 mins", minutes).arg(minutes)
+        text = I18nd.tr("%1 min", "%1 mins", minutes).arg(minutes)
     } else {
-        text = i18n.tr("%1 sec", "%1 secs", seconds).arg(seconds)
+        text = I18nd.tr("%1 sec", "%1 secs", seconds).arg(seconds)
     }
 
     return text;

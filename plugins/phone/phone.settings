@@ -2,7 +2,7 @@
     "plugin": "phone-plugin",
     "icon": "preferences-system-phone-symbolic",
     "name": "Phone",
-    "translations": "lomiri-system-settings",
+    "translations": "lomiri-system-settings-phone",
     "category": "system",
     "priority": 2,
     "form-factors": [

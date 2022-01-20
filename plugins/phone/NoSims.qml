@@ -21,17 +21,18 @@
 import QtQuick 2.4
 import Lomiri.Components 1.3
 import Lomiri.Components.ListItems 1.3 as ListItem
+import "i18nd.js" as I18nd
 
 Column {
 
     ListItem.Standard {
-        text: i18n.tr("Call forwarding")
+        text: I18nd.tr("Call forwarding")
         progression: true
         enabled: false
     }
 
     ListItem.Standard {
-        text: i18n.tr("Call waiting")
+        text: I18nd.tr("Call waiting")
         progression: true
         enabled: false
     }
@@ -39,7 +40,7 @@ Column {
     ListItem.Divider {}
 
     ListItem.Standard {
-        text: i18n.tr("Services")
+        text: I18nd.tr("Services")
         progression: true
         enabled: false
     }

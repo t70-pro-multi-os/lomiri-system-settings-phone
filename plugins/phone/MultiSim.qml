@@ -23,6 +23,7 @@ import GSettings 1.0
 import SystemSettings 1.0
 import Lomiri.Components 1.3
 import Lomiri.Components.ListItems 1.3 as ListItem
+import "i18nd.js" as I18nd
 
 Column {
 
@@ -39,7 +40,7 @@ Column {
 
             ListItem.Standard {
                 objectName: "callWaitSim" + index
-                text: i18n.tr("Call waiting")
+                text: I18nd.tr("Call waiting")
                 progression: true
                 onClicked: pageStack.addPageToNextColumn(root,
                     Qt.resolvedUrl("CallWaiting.qml"), {
@@ -51,7 +52,7 @@ Column {
 
             ListItem.SingleValue {
                 objectName: "callFwdSim" + index
-                text: i18n.tr("Call forwarding")
+                text: I18nd.tr("Call forwarding")
                 progression: true
                 value: sims[index].getCallForwardingSummary()
                 onClicked: pageStack.addPageToNextColumn(root,
@@ -64,7 +65,7 @@ Column {
 
             ListItem.Standard {
                 objectName: "simServicesSim" + index
-                text: i18n.tr("Services")
+                text: I18nd.tr("Services")
                 progression: true
                 enabled: {
                     var num;

@@ -21,17 +21,18 @@
 import QtQuick 2.4
 import Lomiri.Components 1.3
 import Lomiri.Components.ListItems 1.3 as ListItem
+import "i18nd.js" as I18nd
 
 Column {
 
     property var sim
     property string carrierName: sim.netReg.name
-    property string carrierString: carrierName ? carrierName : i18n.tr("SIM")
+    property string carrierString: carrierName ? carrierName : I18nd.tr("SIM")
 
 
     ListItem.Standard {
         objectName: "callWait"
-        text: i18n.tr("Call waiting")
+        text: I18nd.tr("Call waiting")
         progression: true
         onClicked: pageStack.addPageToNextColumn(root,
             Qt.resolvedUrl("CallWaiting.qml"), {sim: sim})
@@ -39,7 +40,7 @@ Column {
 
     ListItem.SingleValue {
         objectName: "callFwd"
-        text: i18n.tr("Call forwarding")
+        text: I18nd.tr("Call forwarding")
         showDivider: false
         progression: true
         value: sim.getCallForwardingSummary()
@@ -52,7 +53,7 @@ Column {
     ListItem.Standard {
         objectName: "simServices"
         // TRANSLATORS: %1 is the name of the (network) carrier
-        text: i18n.tr("%1 Services").arg(carrierString)
+        text: I18nd.tr("%1 Services").arg(carrierString)
         progression: true
         showDivider: false
         enabled: {

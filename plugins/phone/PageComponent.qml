@@ -25,11 +25,12 @@ import Lomiri.Components.ListItems 1.3 as ListItem
 import Lomiri.SystemSettings.Sound 1.0
 import MeeGo.QOfono 0.2
 import "sims.js" as Sims
+import "i18nd.js" as I18nd
 
 ItemPage {
     id: root
     objectName: "phonePage"
-    title: i18n.tr("Phone")
+    title: I18nd.tr("Phone")
     flickable: flick
 
     property var modemsSorted: []
@@ -99,7 +100,7 @@ ItemPage {
                     Component.onCompleted: checked = serverChecked
                     onTriggered: soundPlugin.dialpadSoundsEnabled = checked
                 }
-                text: i18n.tr("Dialpad tones")
+                text: I18nd.tr("Dialpad tones")
             }
         }
     }

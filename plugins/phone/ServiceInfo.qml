@@ -24,6 +24,7 @@ import Lomiri.Components 1.3
 import Lomiri.Components.ListItems 1.3 as ListItem
 import Ubuntu.History 0.1
 import "dateUtils.js" as DateUtils
+import "i18nd.js" as I18nd
 
 ItemPage {
     property string serviceName
@@ -106,7 +107,7 @@ ItemPage {
                     objectName: "calledLabel"
                     anchors.horizontalCenter: parent.horizontalCenter
                     visible: lastTimestamp
-                    text: i18n.tr("Last called %1").arg(DateUtils.formatFriendlyDate(lastTimestamp))
+                    text: I18nd.tr("Last called %1").arg(DateUtils.formatFriendlyDate(lastTimestamp))
                 }
             }
         }
@@ -116,7 +117,7 @@ ItemPage {
         anchors.bottom: parent.bottom
         control: Button {
             width: parent.width - units.gu(4)
-            text: i18n.tr("Call")
+            text: I18nd.tr("Call")
             onClicked: Qt.openUrlExternally("tel:///" + encodeURIComponent(
                 serviceNumber))
         }

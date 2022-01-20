@@ -53,5 +53,5 @@ foreach(i ${languages})
     add_custom_target(${i}gen ALL DEPENDS ${i}.mo)
     install(FILES ${CMAKE_CURRENT_BINARY_DIR}/${i}.mo
         DESTINATION share/locale/${i}/LC_MESSAGES
-        RENAME lomiri-system-settings-security-privacy.mo)
+        RENAME lomiri-system-settings-phone.mo)
 endforeach()
