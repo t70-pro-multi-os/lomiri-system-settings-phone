@@ -22,7 +22,8 @@ import QtQuick 2.4
 import SystemSettings 1.0
 import Lomiri.Components 1.3
 import Lomiri.Components.ListItems 1.3 as ListItem
-import Ubuntu.History 0.1
+import Lomiri.History 0.1
+import Lomiri.Telephony 0.1
 import "dateUtils.js" as DateUtils
 import "i18nd.js" as I18nd
 
