@@ -35,47 +35,6 @@ ItemPage {
 
     HistoryEventModel {
         id: historyEventModel
-        type: HistoryThreadModel.EventTypeVoice
-        sort: HistorySort {
-            sortField: "timestamp"
-            sortOrder: HistorySort.DescendingOrder
-        }
-
-        property string phoneNumber: serviceNumber
-        onCountChanged: lastTimestamp = historyEventModel.get(0).timestamp
-
-        filter: HistoryUnionFilter {
-            // FIXME: this is not the best API for this case, but will be changed later
-            HistoryIntersectionFilter {
-                HistoryFilter {
-                    property string threadId: historyEventModel.threadIdForParticipants("ofono/ofono/account0",
-                                                                                        HistoryThreadModel.EventTypeVoice,
-                                                                                        [historyEventModel.phoneNumber],
-                                                                                        HistoryThreadModel.MatchPhoneNumber);
-                    filterProperty: "threadId"
-                    filterValue: threadId != "" ? threadId : "something that won't match"
-                }
-                HistoryFilter {
-                    filterProperty: "accountId"
-                    filterValue: "ofono/ofono/account0"
-                }
-            }
-
-            HistoryIntersectionFilter {
-                HistoryFilter {
-                    property string threadId: historyEventModel.threadIdForParticipants("ofono/ofono/account1",
-                                                                                        HistoryThreadModel.EventTypeVoice,
-                                                                                        [historyEventModel.phoneNumber],
-                                                                                        HistoryThreadModel.MatchPhoneNumber);
-                    filterProperty: "threadId"
-                    filterValue: threadId != "" ? threadId : "something that won't match"
-                }
-                HistoryFilter {
-                    filterProperty: "accountId"
-                    filterValue: "ofono/ofono/account1"
-                }
-            }
-        }
     }
 
     Column {
@@ -121,6 +80,27 @@ ItemPage {
             text: I18nd.tr("Call")
             onClicked: Qt.openUrlExternally("tel:///" + encodeURIComponent(
                 serviceNumber))
+        }
+    }
+
+    Component.onCompleted: {
+        var lastDate = new Date(0)
+        var accounts = telepathyHelper.voiceAccounts.all
+        for (var i = 0; i < accounts.length; i++) {
+            var thread = historyEventModel.threadForParticipants(accounts[i].accountId,
+                 HistoryThreadModel.EventTypeVoice,
+                 [serviceNumber],
+                 HistoryThreadModel.MatchPhoneNumber)
+            if (thread) {
+                var date = new Date(thread.timestamp)
+                if (date > lastDate) {
+                    lastDate = date
+                }
+            }
+        }
+
+        if (lastDate > new Date(0)) {
+            lastTimestamp = lastDate
         }
     }
 }
