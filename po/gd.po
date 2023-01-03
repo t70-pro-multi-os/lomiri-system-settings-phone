@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings-phone\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-12-18 11:12-0600\n"
+"POT-Creation-Date: 2021-12-29 16:30+0000\n"
 "PO-Revision-Date: 2014-10-20 19:38+0000\n"
 "Last-Translator: GunChleoc <Unknown>\n"
 "Language-Team: Fòram na Gàidhlig\n"
@@ -21,23 +21,20 @@ msgstr ""
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 "X-Generator: Launchpad (build 17628)\n"
 
-#: ../plugins/phone/CallForwarding.qml:240
-msgid "Cancel"
-msgstr "Sguir dheth"
+#. TRANSLATORS: This string will be truncated on smaller displays.
+#: ../plugins/phone/CallForwardItem.qml:157
+#: ../plugins/phone/CallForwardItem.qml:202
+msgid "Forward to"
+msgstr "Sìn air adhart gu"
 
-#: ../plugins/phone/CallForwarding.qml:253
-msgid "Set"
-msgstr "Suidhich"
+#: ../plugins/phone/CallForwardItem.qml:171
+#, fuzzy
+msgid "Enter a number"
+msgstr "Àireamh fòn"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../plugins/phone/PageComponent.qml:32
-#: ../build/po/settings.js:250
-msgid "Phone"
-msgstr "Fòn"
-
-#: ../plugins/phone/CallForwarding.qml:305
-msgid "OK"
-msgstr "Ceart ma-thà"
+#: ../plugins/phone/CallForwardItem.qml:218
+msgid "Call forwarding can’t be changed right now."
+msgstr ""
 
 #: ../plugins/phone/CallForwarding.qml:45 ../plugins/phone/MultiSim.qml:54
 #: ../plugins/phone/NoSims.qml:28 ../plugins/phone/SingleSim.qml:42
@@ -78,6 +75,14 @@ msgstr "Chan eil ModemManager ri làimh"
 msgid "Contacts…"
 msgstr ""
 
+#: ../plugins/phone/CallForwarding.qml:240
+msgid "Cancel"
+msgstr "Sguir dheth"
+
+#: ../plugins/phone/CallForwarding.qml:253
+msgid "Set"
+msgstr "Suidhich"
+
 #: ../plugins/phone/CallForwarding.qml:274
 #, fuzzy
 msgid "Please select a phone number"
@@ -96,6 +101,10 @@ msgstr ""
 msgid "Contact not associated with any phone number."
 msgstr ""
 
+#: ../plugins/phone/CallForwarding.qml:305
+msgid "OK"
+msgstr "Ceart ma-thà"
+
 #: ../plugins/phone/CallForwarding.qml:382
 #, fuzzy
 msgid "All calls"
@@ -109,21 +118,6 @@ msgstr "Gairmean fòn:"
 #: ../plugins/phone/CallForwarding.qml:386
 msgid "Off"
 msgstr "Dheth"
-
-#. TRANSLATORS: This string will be truncated on smaller displays.
-#: ../plugins/phone/CallForwardItem.qml:157
-#: ../plugins/phone/CallForwardItem.qml:202
-msgid "Forward to"
-msgstr "Sìn air adhart gu"
-
-#: ../plugins/phone/CallForwardItem.qml:171
-#, fuzzy
-msgid "Enter a number"
-msgstr "Àireamh fòn"
-
-#: ../plugins/phone/CallForwardItem.qml:218
-msgid "Call forwarding can’t be changed right now."
-msgstr ""
 
 #: ../plugins/phone/CallWaiting.qml:31 ../plugins/phone/CallWaiting.qml:86
 #: ../plugins/phone/MultiSim.qml:42 ../plugins/phone/NoSims.qml:34
@@ -142,6 +136,10 @@ msgstr ""
 #: ../plugins/phone/MultiSim.qml:67 ../plugins/phone/NoSims.qml:42
 msgid "Services"
 msgstr "Seirbheisean"
+
+#: ../plugins/phone/PageComponent.qml:32
+msgid "Phone"
+msgstr "Fòn"
 
 #: ../plugins/phone/PageComponent.qml:102
 #, fuzzy
@@ -167,43 +165,26 @@ msgstr "Seirbheisean %1"
 msgid "SIM"
 msgstr "SIM"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:10
-msgid "phone"
-msgstr "phone;fòn"
+#~ msgid "phone"
+#~ msgstr "phone;fòn"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:254
-msgid "services"
-msgstr "seirbheisean"
+#~ msgid "services"
+#~ msgstr "seirbheisean"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:256
-msgid "forwarding"
-msgstr "sìneadh air adhart"
+#~ msgid "forwarding"
+#~ msgstr "sìneadh air adhart"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:258
-msgid "waiting"
-msgstr "feitheamh"
+#~ msgid "waiting"
+#~ msgstr "feitheamh"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:260
-msgid "call"
-msgstr "gairm"
+#~ msgid "call"
+#~ msgstr "gairm"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:262
-msgid "dialpad"
-msgstr "dialpad;daitheal;pada-deitheil;àireamhan"
+#~ msgid "dialpad"
+#~ msgstr "dialpad;daitheal;pada-deitheil;àireamhan"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:264
-msgid "shortcuts"
-msgstr "ath-ghoiridean"
+#~ msgid "shortcuts"
+#~ msgstr "ath-ghoiridean"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:266
-msgid "numbers"
-msgstr "àireamhan"
-
+#~ msgid "numbers"
+#~ msgstr "àireamhan"

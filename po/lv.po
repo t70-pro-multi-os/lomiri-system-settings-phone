@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings-phone\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-12-18 11:12-0600\n"
+"POT-Creation-Date: 2021-12-29 16:30+0000\n"
 "PO-Revision-Date: 2015-03-01 07:38+0000\n"
 "Last-Translator: Rūdolfs Mazurs <Unknown>\n"
 "Language-Team: Latvian <lv@li.org>\n"
@@ -20,23 +20,20 @@ msgstr ""
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 "X-Generator: Launchpad (build 17628)\n"
 
-#: ../plugins/phone/CallForwarding.qml:240
-msgid "Cancel"
-msgstr "Atcelt"
+#. TRANSLATORS: This string will be truncated on smaller displays.
+#: ../plugins/phone/CallForwardItem.qml:157
+#: ../plugins/phone/CallForwardItem.qml:202
+msgid "Forward to"
+msgstr "Pārsūtīt uz"
 
-#: ../plugins/phone/CallForwarding.qml:253
-msgid "Set"
-msgstr "Iestatīt"
+#: ../plugins/phone/CallForwardItem.qml:171
+#, fuzzy
+msgid "Enter a number"
+msgstr "Tālruņa numurs"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../plugins/phone/PageComponent.qml:32
-#: ../build/po/settings.js:250
-msgid "Phone"
-msgstr "Tālrunis"
-
-#: ../plugins/phone/CallForwarding.qml:305
-msgid "OK"
-msgstr "Labi"
+#: ../plugins/phone/CallForwardItem.qml:218
+msgid "Call forwarding can’t be changed right now."
+msgstr ""
 
 #: ../plugins/phone/CallForwarding.qml:45 ../plugins/phone/MultiSim.qml:54
 #: ../plugins/phone/NoSims.qml:28 ../plugins/phone/SingleSim.qml:42
@@ -77,6 +74,14 @@ msgstr "ModemManager nav pieejams"
 msgid "Contacts…"
 msgstr ""
 
+#: ../plugins/phone/CallForwarding.qml:240
+msgid "Cancel"
+msgstr "Atcelt"
+
+#: ../plugins/phone/CallForwarding.qml:253
+msgid "Set"
+msgstr "Iestatīt"
+
 #: ../plugins/phone/CallForwarding.qml:274
 #, fuzzy
 msgid "Please select a phone number"
@@ -95,6 +100,10 @@ msgstr ""
 msgid "Contact not associated with any phone number."
 msgstr ""
 
+#: ../plugins/phone/CallForwarding.qml:305
+msgid "OK"
+msgstr "Labi"
+
 #: ../plugins/phone/CallForwarding.qml:382
 #, fuzzy
 msgid "All calls"
@@ -108,21 +117,6 @@ msgstr "Tālruņa zvani:"
 #: ../plugins/phone/CallForwarding.qml:386
 msgid "Off"
 msgstr "Izslēgts"
-
-#. TRANSLATORS: This string will be truncated on smaller displays.
-#: ../plugins/phone/CallForwardItem.qml:157
-#: ../plugins/phone/CallForwardItem.qml:202
-msgid "Forward to"
-msgstr "Pārsūtīt uz"
-
-#: ../plugins/phone/CallForwardItem.qml:171
-#, fuzzy
-msgid "Enter a number"
-msgstr "Tālruņa numurs"
-
-#: ../plugins/phone/CallForwardItem.qml:218
-msgid "Call forwarding can’t be changed right now."
-msgstr ""
 
 #: ../plugins/phone/CallWaiting.qml:31 ../plugins/phone/CallWaiting.qml:86
 #: ../plugins/phone/MultiSim.qml:42 ../plugins/phone/NoSims.qml:34
@@ -141,6 +135,10 @@ msgstr ""
 #: ../plugins/phone/MultiSim.qml:67 ../plugins/phone/NoSims.qml:42
 msgid "Services"
 msgstr "Pakalpojumi"
+
+#: ../plugins/phone/PageComponent.qml:32
+msgid "Phone"
+msgstr "Tālrunis"
 
 #: ../plugins/phone/PageComponent.qml:102
 #, fuzzy
@@ -166,43 +164,26 @@ msgstr "%1 pakalpojumi"
 msgid "SIM"
 msgstr "SIM"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:10
-msgid "phone"
-msgstr "tālrunis"
+#~ msgid "phone"
+#~ msgstr "tālrunis"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:254
-msgid "services"
-msgstr "pakalpojumi"
+#~ msgid "services"
+#~ msgstr "pakalpojumi"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:256
-msgid "forwarding"
-msgstr "pārsūtīšana"
+#~ msgid "forwarding"
+#~ msgstr "pārsūtīšana"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:258
-msgid "waiting"
-msgstr "gaidīšana"
+#~ msgid "waiting"
+#~ msgstr "gaidīšana"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:260
-msgid "call"
-msgstr "zvans"
+#~ msgid "call"
+#~ msgstr "zvans"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:262
-msgid "dialpad"
-msgstr "ciparnīca"
+#~ msgid "dialpad"
+#~ msgstr "ciparnīca"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:264
-msgid "shortcuts"
-msgstr "saīsnes"
+#~ msgid "shortcuts"
+#~ msgstr "saīsnes"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:266
-msgid "numbers"
-msgstr "numuri"
-
+#~ msgid "numbers"
+#~ msgstr "numuri"

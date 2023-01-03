@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings-phone\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-12-18 11:12-0600\n"
+"POT-Creation-Date: 2021-12-29 16:30+0000\n"
 "PO-Revision-Date: 2021-03-09 20:27+0000\n"
 "Last-Translator: Zmicer <nashtlumach@gmail.com>\n"
 "Language-Team: Belarusian <https://translate.ubports.com/projects/ubports/"
@@ -16,28 +16,24 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<="
-"4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
+"%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 "X-Generator: Weblate 3.11.3\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
-#: ../plugins/phone/CallForwarding.qml:240
-msgid "Cancel"
-msgstr "Скасаваць"
+#. TRANSLATORS: This string will be truncated on smaller displays.
+#: ../plugins/phone/CallForwardItem.qml:157
+#: ../plugins/phone/CallForwardItem.qml:202
+msgid "Forward to"
+msgstr "Перанакіраваць"
 
-#: ../plugins/phone/CallForwarding.qml:253
-msgid "Set"
-msgstr "Вызначыць"
+#: ../plugins/phone/CallForwardItem.qml:171
+msgid "Enter a number"
+msgstr "Увядзіце нумар"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../plugins/phone/PageComponent.qml:32
-#: ../build/po/settings.js:250
-msgid "Phone"
-msgstr "Тэлефон"
-
-#: ../plugins/phone/CallForwarding.qml:305
-msgid "OK"
-msgstr "Добра"
+#: ../plugins/phone/CallForwardItem.qml:218
+msgid "Call forwarding can’t be changed right now."
+msgstr "Зараз немагчыма змяніць перанакіраванне выклікаў."
 
 #: ../plugins/phone/CallForwarding.qml:45 ../plugins/phone/MultiSim.qml:54
 #: ../plugins/phone/NoSims.qml:28 ../plugins/phone/SingleSim.qml:42
@@ -76,6 +72,14 @@ msgstr "Тэлефон недасяжны"
 msgid "Contacts…"
 msgstr "Кантакты…"
 
+#: ../plugins/phone/CallForwarding.qml:240
+msgid "Cancel"
+msgstr "Скасаваць"
+
+#: ../plugins/phone/CallForwarding.qml:253
+msgid "Set"
+msgstr "Вызначыць"
+
 #: ../plugins/phone/CallForwarding.qml:274
 msgid "Please select a phone number"
 msgstr "Калі ласка, абярыце нумар тэлефона"
@@ -92,6 +96,10 @@ msgstr "Не атрымалася перанакіраваць выклік гэ
 msgid "Contact not associated with any phone number."
 msgstr "У кантакту няма тэлефонных нумароў."
 
+#: ../plugins/phone/CallForwarding.qml:305
+msgid "OK"
+msgstr "Добра"
+
 #: ../plugins/phone/CallForwarding.qml:382
 msgid "All calls"
 msgstr "Усе выклікі"
@@ -103,20 +111,6 @@ msgstr "Некаторыя выклікі"
 #: ../plugins/phone/CallForwarding.qml:386
 msgid "Off"
 msgstr "Выкл"
-
-#. TRANSLATORS: This string will be truncated on smaller displays.
-#: ../plugins/phone/CallForwardItem.qml:157
-#: ../plugins/phone/CallForwardItem.qml:202
-msgid "Forward to"
-msgstr "Перанакіраваць"
-
-#: ../plugins/phone/CallForwardItem.qml:171
-msgid "Enter a number"
-msgstr "Увядзіце нумар"
-
-#: ../plugins/phone/CallForwardItem.qml:218
-msgid "Call forwarding can’t be changed right now."
-msgstr "Зараз немагчыма змяніць перанакіраванне выклікаў."
 
 #: ../plugins/phone/CallWaiting.qml:31 ../plugins/phone/CallWaiting.qml:86
 #: ../plugins/phone/MultiSim.qml:42 ../plugins/phone/NoSims.qml:34
@@ -135,6 +129,10 @@ msgstr ""
 #: ../plugins/phone/MultiSim.qml:67 ../plugins/phone/NoSims.qml:42
 msgid "Services"
 msgstr "Службы"
+
+#: ../plugins/phone/PageComponent.qml:32
+msgid "Phone"
+msgstr "Тэлефон"
 
 #: ../plugins/phone/PageComponent.qml:102
 msgid "Dialpad tones"
@@ -159,43 +157,26 @@ msgstr "Паслугі %1"
 msgid "SIM"
 msgstr "SIM-картка"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:10
-msgid "phone"
-msgstr "тэлефон"
+#~ msgid "phone"
+#~ msgstr "тэлефон"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:254
-msgid "services"
-msgstr "службы"
+#~ msgid "services"
+#~ msgstr "службы"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:256
-msgid "forwarding"
-msgstr "перанакіраванне"
+#~ msgid "forwarding"
+#~ msgstr "перанакіраванне"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:258
-msgid "waiting"
-msgstr "чаканне"
+#~ msgid "waiting"
+#~ msgstr "чаканне"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:260
-msgid "call"
-msgstr "выклік"
+#~ msgid "call"
+#~ msgstr "выклік"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:262
-msgid "dialpad"
-msgstr "клавіятура"
+#~ msgid "dialpad"
+#~ msgstr "клавіятура"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:264
-msgid "shortcuts"
-msgstr "спалучэнні клавіш"
+#~ msgid "shortcuts"
+#~ msgstr "спалучэнні клавіш"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:266
-msgid "numbers"
-msgstr "нумары"
-
+#~ msgid "numbers"
+#~ msgstr "нумары"

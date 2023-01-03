@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings-phone\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-12-18 11:12-0600\n"
+"POT-Creation-Date: 2021-12-29 16:30+0000\n"
 "PO-Revision-Date: 2020-11-23 18:30+0000\n"
 "Last-Translator: Jiri Grönroos <jiri.gronroos@iki.fi>\n"
 "Language-Team: Finnish <https://translate.ubports.com/projects/ubports/"
@@ -20,23 +20,19 @@ msgstr ""
 "X-Generator: Weblate 3.11.3\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
-#: ../plugins/phone/CallForwarding.qml:240
-msgid "Cancel"
-msgstr "Peru"
+#. TRANSLATORS: This string will be truncated on smaller displays.
+#: ../plugins/phone/CallForwardItem.qml:157
+#: ../plugins/phone/CallForwardItem.qml:202
+msgid "Forward to"
+msgstr "Siirrä"
 
-#: ../plugins/phone/CallForwarding.qml:253
-msgid "Set"
-msgstr "Aseta"
+#: ../plugins/phone/CallForwardItem.qml:171
+msgid "Enter a number"
+msgstr "Anna numero"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../plugins/phone/PageComponent.qml:32
-#: ../build/po/settings.js:250
-msgid "Phone"
-msgstr "Puhelin"
-
-#: ../plugins/phone/CallForwarding.qml:305
-msgid "OK"
-msgstr "Selvä"
+#: ../plugins/phone/CallForwardItem.qml:218
+msgid "Call forwarding can’t be changed right now."
+msgstr "Soitonsiirtoa ei voi muuttaa juuri nyt."
 
 #: ../plugins/phone/CallForwarding.qml:45 ../plugins/phone/MultiSim.qml:54
 #: ../plugins/phone/NoSims.qml:28 ../plugins/phone/SingleSim.qml:42
@@ -75,6 +71,14 @@ msgstr "Puhelin ei ole tavoitettavissa"
 msgid "Contacts…"
 msgstr "Yhteystiedot…"
 
+#: ../plugins/phone/CallForwarding.qml:240
+msgid "Cancel"
+msgstr "Peru"
+
+#: ../plugins/phone/CallForwarding.qml:253
+msgid "Set"
+msgstr "Aseta"
+
 #: ../plugins/phone/CallForwarding.qml:274
 msgid "Please select a phone number"
 msgstr "Valitse puhelinnumero"
@@ -91,6 +95,10 @@ msgstr "Ei voitu siirtää tälle yhteystiedolle"
 msgid "Contact not associated with any phone number."
 msgstr "Yhteystietoa ei ole yhdistetty mihinkään puhelinnumeroon."
 
+#: ../plugins/phone/CallForwarding.qml:305
+msgid "OK"
+msgstr "Selvä"
+
 #: ../plugins/phone/CallForwarding.qml:382
 msgid "All calls"
 msgstr "Kaikki puhelut"
@@ -102,20 +110,6 @@ msgstr "Joitakin puheluja"
 #: ../plugins/phone/CallForwarding.qml:386
 msgid "Off"
 msgstr "Pois"
-
-#. TRANSLATORS: This string will be truncated on smaller displays.
-#: ../plugins/phone/CallForwardItem.qml:157
-#: ../plugins/phone/CallForwardItem.qml:202
-msgid "Forward to"
-msgstr "Siirrä"
-
-#: ../plugins/phone/CallForwardItem.qml:171
-msgid "Enter a number"
-msgstr "Anna numero"
-
-#: ../plugins/phone/CallForwardItem.qml:218
-msgid "Call forwarding can’t be changed right now."
-msgstr "Soitonsiirtoa ei voi muuttaa juuri nyt."
 
 #: ../plugins/phone/CallWaiting.qml:31 ../plugins/phone/CallWaiting.qml:86
 #: ../plugins/phone/MultiSim.qml:42 ../plugins/phone/NoSims.qml:34
@@ -134,6 +128,10 @@ msgstr ""
 #: ../plugins/phone/MultiSim.qml:67 ../plugins/phone/NoSims.qml:42
 msgid "Services"
 msgstr "Palvelut"
+
+#: ../plugins/phone/PageComponent.qml:32
+msgid "Phone"
+msgstr "Puhelin"
 
 #: ../plugins/phone/PageComponent.qml:102
 msgid "Dialpad tones"
@@ -158,43 +156,26 @@ msgstr "%1-palvelut"
 msgid "SIM"
 msgstr "SIM"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:10
-msgid "phone"
-msgstr "puhelin"
+#~ msgid "phone"
+#~ msgstr "puhelin"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:254
-msgid "services"
-msgstr "palvelut"
+#~ msgid "services"
+#~ msgstr "palvelut"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:256
-msgid "forwarding"
-msgstr "soitonsiirto"
+#~ msgid "forwarding"
+#~ msgstr "soitonsiirto"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:258
-msgid "waiting"
-msgstr "odottaa"
+#~ msgid "waiting"
+#~ msgstr "odottaa"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:260
-msgid "call"
-msgstr "puhelu"
+#~ msgid "call"
+#~ msgstr "puhelu"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:262
-msgid "dialpad"
-msgstr "numeronäppäimistö"
+#~ msgid "dialpad"
+#~ msgstr "numeronäppäimistö"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:264
-msgid "shortcuts"
-msgstr "oikotiet"
+#~ msgid "shortcuts"
+#~ msgstr "oikotiet"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:266
-msgid "numbers"
-msgstr "numerot"
-
+#~ msgid "numbers"
+#~ msgstr "numerot"

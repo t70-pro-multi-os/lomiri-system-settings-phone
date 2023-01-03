@@ -7,11 +7,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings-phone\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-12-18 11:12-0600\n"
+"POT-Creation-Date: 2021-12-29 16:30+0000\n"
 "PO-Revision-Date: 2019-07-07 21:48+0000\n"
 "Last-Translator: Aitzol Berasategi <aitzol@disroot.org>\n"
-"Language-Team: Basque <https://translate.ubports.com/projects/ubports/"
-"system-settings/eu/>\n"
+"Language-Team: Basque <https://translate.ubports.com/projects/ubports/system-"
+"settings/eu/>\n"
 "Language: eu\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -20,23 +20,20 @@ msgstr ""
 "X-Generator: Weblate 3.6.1\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
-#: ../plugins/phone/CallForwarding.qml:240
-msgid "Cancel"
-msgstr "Utzi"
+#. TRANSLATORS: This string will be truncated on smaller displays.
+#: ../plugins/phone/CallForwardItem.qml:157
+#: ../plugins/phone/CallForwardItem.qml:202
+msgid "Forward to"
+msgstr "Birbidali hona:"
 
-#: ../plugins/phone/CallForwarding.qml:253
-msgid "Set"
-msgstr "Ezarri"
+#: ../plugins/phone/CallForwardItem.qml:171
+#, fuzzy
+msgid "Enter a number"
+msgstr "Telefono-zenbakia"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../plugins/phone/PageComponent.qml:32
-#: ../build/po/settings.js:250
-msgid "Phone"
-msgstr "Telefonoa"
-
-#: ../plugins/phone/CallForwarding.qml:305
-msgid "OK"
-msgstr "Ados"
+#: ../plugins/phone/CallForwardItem.qml:218
+msgid "Call forwarding can’t be changed right now."
+msgstr ""
 
 #: ../plugins/phone/CallForwarding.qml:45 ../plugins/phone/MultiSim.qml:54
 #: ../plugins/phone/NoSims.qml:28 ../plugins/phone/SingleSim.qml:42
@@ -77,6 +74,14 @@ msgstr "ModemManager ez dago erabilgarri"
 msgid "Contacts…"
 msgstr ""
 
+#: ../plugins/phone/CallForwarding.qml:240
+msgid "Cancel"
+msgstr "Utzi"
+
+#: ../plugins/phone/CallForwarding.qml:253
+msgid "Set"
+msgstr "Ezarri"
+
 #: ../plugins/phone/CallForwarding.qml:274
 #, fuzzy
 msgid "Please select a phone number"
@@ -95,6 +100,10 @@ msgstr ""
 msgid "Contact not associated with any phone number."
 msgstr ""
 
+#: ../plugins/phone/CallForwarding.qml:305
+msgid "OK"
+msgstr "Ados"
+
 #: ../plugins/phone/CallForwarding.qml:382
 #, fuzzy
 msgid "All calls"
@@ -108,21 +117,6 @@ msgstr "Telefono deiak:"
 #: ../plugins/phone/CallForwarding.qml:386
 msgid "Off"
 msgstr "Desgaituta"
-
-#. TRANSLATORS: This string will be truncated on smaller displays.
-#: ../plugins/phone/CallForwardItem.qml:157
-#: ../plugins/phone/CallForwardItem.qml:202
-msgid "Forward to"
-msgstr "Birbidali hona:"
-
-#: ../plugins/phone/CallForwardItem.qml:171
-#, fuzzy
-msgid "Enter a number"
-msgstr "Telefono-zenbakia"
-
-#: ../plugins/phone/CallForwardItem.qml:218
-msgid "Call forwarding can’t be changed right now."
-msgstr ""
 
 #: ../plugins/phone/CallWaiting.qml:31 ../plugins/phone/CallWaiting.qml:86
 #: ../plugins/phone/MultiSim.qml:42 ../plugins/phone/NoSims.qml:34
@@ -141,6 +135,10 @@ msgstr ""
 #: ../plugins/phone/MultiSim.qml:67 ../plugins/phone/NoSims.qml:42
 msgid "Services"
 msgstr "Zerbitzuak"
+
+#: ../plugins/phone/PageComponent.qml:32
+msgid "Phone"
+msgstr "Telefonoa"
 
 #: ../plugins/phone/PageComponent.qml:102
 #, fuzzy
@@ -166,43 +164,26 @@ msgstr "%1 zerbitzuak"
 msgid "SIM"
 msgstr "SIMa"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:10
-msgid "phone"
-msgstr "telefonoa"
+#~ msgid "phone"
+#~ msgstr "telefonoa"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:254
-msgid "services"
-msgstr "zerbitzuak"
+#~ msgid "services"
+#~ msgstr "zerbitzuak"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:256
-msgid "forwarding"
-msgstr "birbidaltzea"
+#~ msgid "forwarding"
+#~ msgstr "birbidaltzea"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:258
-msgid "waiting"
-msgstr "itxarotea"
+#~ msgid "waiting"
+#~ msgstr "itxarotea"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:260
-msgid "call"
-msgstr "deiak"
+#~ msgid "call"
+#~ msgstr "deiak"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:262
-msgid "dialpad"
-msgstr "markatze-teklatua"
+#~ msgid "dialpad"
+#~ msgstr "markatze-teklatua"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:264
-msgid "shortcuts"
-msgstr "lasterbideak"
+#~ msgid "shortcuts"
+#~ msgstr "lasterbideak"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:266
-msgid "numbers"
-msgstr "zenbakiak"
-
+#~ msgid "numbers"
+#~ msgstr "zenbakiak"

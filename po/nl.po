@@ -7,11 +7,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings-phone\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-12-18 11:12-0600\n"
+"POT-Creation-Date: 2021-12-29 16:30+0000\n"
 "PO-Revision-Date: 2021-03-21 15:22+0000\n"
 "Last-Translator: Heimen Stoffels <vistausss@outlook.com>\n"
-"Language-Team: Dutch <https://translate.ubports.com/projects/ubports/"
-"system-settings/nl/>\n"
+"Language-Team: Dutch <https://translate.ubports.com/projects/ubports/system-"
+"settings/nl/>\n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -20,23 +20,19 @@ msgstr ""
 "X-Generator: Weblate 3.11.3\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
-#: ../plugins/phone/CallForwarding.qml:240
-msgid "Cancel"
-msgstr "Annuleren"
+#. TRANSLATORS: This string will be truncated on smaller displays.
+#: ../plugins/phone/CallForwardItem.qml:157
+#: ../plugins/phone/CallForwardItem.qml:202
+msgid "Forward to"
+msgstr "Doorschakelen naar"
 
-#: ../plugins/phone/CallForwarding.qml:253
-msgid "Set"
-msgstr "Instellen"
+#: ../plugins/phone/CallForwardItem.qml:171
+msgid "Enter a number"
+msgstr "Voer een nummer in"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../plugins/phone/PageComponent.qml:32
-#: ../build/po/settings.js:250
-msgid "Phone"
-msgstr "Telefoon"
-
-#: ../plugins/phone/CallForwarding.qml:305
-msgid "OK"
-msgstr "Uitzetten"
+#: ../plugins/phone/CallForwardItem.qml:218
+msgid "Call forwarding can’t be changed right now."
+msgstr "Kan de instelling 'gesprekken doorsturen' niet aanpassen."
 
 #: ../plugins/phone/CallForwarding.qml:45 ../plugins/phone/MultiSim.qml:54
 #: ../plugins/phone/NoSims.qml:28 ../plugins/phone/SingleSim.qml:42
@@ -75,6 +71,14 @@ msgstr "Mijn telefoon onbereikbaar is"
 msgid "Contacts…"
 msgstr "Contactpersonen…"
 
+#: ../plugins/phone/CallForwarding.qml:240
+msgid "Cancel"
+msgstr "Annuleren"
+
+#: ../plugins/phone/CallForwarding.qml:253
+msgid "Set"
+msgstr "Instellen"
+
 #: ../plugins/phone/CallForwarding.qml:274
 msgid "Please select a phone number"
 msgstr "Kies een telefoonnummer"
@@ -91,6 +95,10 @@ msgstr "Kan niet doorschakelen naar deze contactpersoon"
 msgid "Contact not associated with any phone number."
 msgstr "De contactpersoon is niet gekoppeld aan een telefoonnummer."
 
+#: ../plugins/phone/CallForwarding.qml:305
+msgid "OK"
+msgstr "Uitzetten"
+
 #: ../plugins/phone/CallForwarding.qml:382
 msgid "All calls"
 msgstr "Alle oproepen"
@@ -102,20 +110,6 @@ msgstr "Bepaalde oproepen"
 #: ../plugins/phone/CallForwarding.qml:386
 msgid "Off"
 msgstr "Uit"
-
-#. TRANSLATORS: This string will be truncated on smaller displays.
-#: ../plugins/phone/CallForwardItem.qml:157
-#: ../plugins/phone/CallForwardItem.qml:202
-msgid "Forward to"
-msgstr "Doorschakelen naar"
-
-#: ../plugins/phone/CallForwardItem.qml:171
-msgid "Enter a number"
-msgstr "Voer een nummer in"
-
-#: ../plugins/phone/CallForwardItem.qml:218
-msgid "Call forwarding can’t be changed right now."
-msgstr "Kan de instelling 'gesprekken doorsturen' niet aanpassen."
 
 #: ../plugins/phone/CallWaiting.qml:31 ../plugins/phone/CallWaiting.qml:86
 #: ../plugins/phone/MultiSim.qml:42 ../plugins/phone/NoSims.qml:34
@@ -134,6 +128,10 @@ msgstr ""
 #: ../plugins/phone/MultiSim.qml:67 ../plugins/phone/NoSims.qml:42
 msgid "Services"
 msgstr "Diensten"
+
+#: ../plugins/phone/PageComponent.qml:32
+msgid "Phone"
+msgstr "Telefoon"
 
 #: ../plugins/phone/PageComponent.qml:102
 msgid "Dialpad tones"
@@ -158,43 +156,26 @@ msgstr "%1-diensten"
 msgid "SIM"
 msgstr "Simkaart"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:10
-msgid "phone"
-msgstr "telefoon"
+#~ msgid "phone"
+#~ msgstr "telefoon"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:254
-msgid "services"
-msgstr "diensten"
+#~ msgid "services"
+#~ msgstr "diensten"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:256
-msgid "forwarding"
-msgstr "doorschakelen"
+#~ msgid "forwarding"
+#~ msgstr "doorschakelen"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:258
-msgid "waiting"
-msgstr "wachten"
+#~ msgid "waiting"
+#~ msgstr "wachten"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:260
-msgid "call"
-msgstr "bellen"
+#~ msgid "call"
+#~ msgstr "bellen"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:262
-msgid "dialpad"
-msgstr "toetsenblok"
+#~ msgid "dialpad"
+#~ msgstr "toetsenblok"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:264
-msgid "shortcuts"
-msgstr "sneltoetsen"
+#~ msgid "shortcuts"
+#~ msgstr "sneltoetsen"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:266
-msgid "numbers"
-msgstr "nummers"
-
+#~ msgid "numbers"
+#~ msgstr "nummers"

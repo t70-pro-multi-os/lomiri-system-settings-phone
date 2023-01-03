@@ -7,11 +7,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings-phone\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-12-18 11:12-0600\n"
+"POT-Creation-Date: 2021-12-29 16:30+0000\n"
 "PO-Revision-Date: 2021-01-18 04:27+0000\n"
 "Last-Translator: GK <miscgk@pm.me>\n"
-"Language-Team: Tamil <https://translate.ubports.com/projects/ubports/"
-"system-settings/ta/>\n"
+"Language-Team: Tamil <https://translate.ubports.com/projects/ubports/system-"
+"settings/ta/>\n"
 "Language: ta\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -20,23 +20,19 @@ msgstr ""
 "X-Generator: Weblate 3.11.3\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
-#: ../plugins/phone/CallForwarding.qml:240
-msgid "Cancel"
-msgstr "தவிர்க்க"
+#. TRANSLATORS: This string will be truncated on smaller displays.
+#: ../plugins/phone/CallForwardItem.qml:157
+#: ../plugins/phone/CallForwardItem.qml:202
+msgid "Forward to"
+msgstr "முன்னனுப்பு எண்"
 
-#: ../plugins/phone/CallForwarding.qml:253
-msgid "Set"
-msgstr "அமைக்க"
+#: ../plugins/phone/CallForwardItem.qml:171
+msgid "Enter a number"
+msgstr "எண்ணை உள்ளிடுக"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../plugins/phone/PageComponent.qml:32
-#: ../build/po/settings.js:250
-msgid "Phone"
-msgstr "தொலைபேசி"
-
-#: ../plugins/phone/CallForwarding.qml:305
-msgid "OK"
-msgstr "சரி"
+#: ../plugins/phone/CallForwardItem.qml:218
+msgid "Call forwarding can’t be changed right now."
+msgstr ""
 
 #: ../plugins/phone/CallForwarding.qml:45 ../plugins/phone/MultiSim.qml:54
 #: ../plugins/phone/NoSims.qml:28 ../plugins/phone/SingleSim.qml:42
@@ -75,6 +71,14 @@ msgstr "எனது தொலைபேசி தொடர்பிலி�
 msgid "Contacts…"
 msgstr ""
 
+#: ../plugins/phone/CallForwarding.qml:240
+msgid "Cancel"
+msgstr "தவிர்க்க"
+
+#: ../plugins/phone/CallForwarding.qml:253
+msgid "Set"
+msgstr "அமைக்க"
+
 #: ../plugins/phone/CallForwarding.qml:274
 msgid "Please select a phone number"
 msgstr "தொலைபேசி எண்ணைத் தேர்வு செய்க"
@@ -91,6 +95,10 @@ msgstr "இந்தத் தொடர்பை முன்னனுப்�
 msgid "Contact not associated with any phone number."
 msgstr "இந்தத் தொடர்புடன் சேர்ந்த தொலைபேசி எண் எதுவுமில்லை."
 
+#: ../plugins/phone/CallForwarding.qml:305
+msgid "OK"
+msgstr "சரி"
+
 #: ../plugins/phone/CallForwarding.qml:382
 msgid "All calls"
 msgstr "அனைத்து அழைப்புகள்"
@@ -103,20 +111,6 @@ msgstr "சில அழைப்புகள்"
 msgid "Off"
 msgstr "அணை"
 
-#. TRANSLATORS: This string will be truncated on smaller displays.
-#: ../plugins/phone/CallForwardItem.qml:157
-#: ../plugins/phone/CallForwardItem.qml:202
-msgid "Forward to"
-msgstr "முன்னனுப்பு எண்"
-
-#: ../plugins/phone/CallForwardItem.qml:171
-msgid "Enter a number"
-msgstr "எண்ணை உள்ளிடுக"
-
-#: ../plugins/phone/CallForwardItem.qml:218
-msgid "Call forwarding can’t be changed right now."
-msgstr ""
-
 #: ../plugins/phone/CallWaiting.qml:31 ../plugins/phone/CallWaiting.qml:86
 #: ../plugins/phone/MultiSim.qml:42 ../plugins/phone/NoSims.qml:34
 #: ../plugins/phone/SingleSim.qml:34
@@ -128,12 +122,16 @@ msgid ""
 "Lets you answer or start a new call while on another call, and switch "
 "between them"
 msgstr ""
-"உங்களை பதிலளிக்க அல்லது மற்றொரு அழைப்பிலிருக்கும்பொழுது புதிய அழைப்பை "
-"உருவாக்கி, அவ்விரண்டிற்குமிடையில் மாற்றவைக்கும்"
+"உங்களை பதிலளிக்க அல்லது மற்றொரு அழைப்பிலிருக்கும்பொழுது புதிய அழைப்பை உருவாக்கி, "
+"அவ்விரண்டிற்குமிடையில் மாற்றவைக்கும்"
 
 #: ../plugins/phone/MultiSim.qml:67 ../plugins/phone/NoSims.qml:42
 msgid "Services"
 msgstr "சேவைகள்"
+
+#: ../plugins/phone/PageComponent.qml:32
+msgid "Phone"
+msgstr "தொலைபேசி"
 
 #: ../plugins/phone/PageComponent.qml:102
 msgid "Dialpad tones"
@@ -158,43 +156,11 @@ msgstr "%1-ன் சேவைகள்"
 msgid "SIM"
 msgstr "செறிவட்டை"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:10
-msgid "phone"
-msgstr "தொலைபேசி"
+#~ msgid "phone"
+#~ msgstr "தொலைபேசி"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:254
-msgid "services"
-msgstr ""
+#~ msgid "call"
+#~ msgstr "அழை"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:256
-msgid "forwarding"
-msgstr ""
-
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:258
-msgid "waiting"
-msgstr ""
-
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:260
-msgid "call"
-msgstr "அழை"
-
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:262
-msgid "dialpad"
-msgstr ""
-
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:264
-msgid "shortcuts"
-msgstr ""
-
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:266
-msgid "numbers"
-msgstr "எண்கள்"
-
+#~ msgid "numbers"
+#~ msgstr "எண்கள்"

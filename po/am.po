@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings-phone\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-12-18 11:12-0600\n"
+"POT-Creation-Date: 2021-12-29 16:30+0000\n"
 "PO-Revision-Date: 2020-12-20 01:00+0000\n"
 "Last-Translator: Samson <sambelet@yahoo.com>\n"
 "Language-Team: Amharic <https://translate.ubports.com/projects/ubports/"
@@ -20,23 +20,19 @@ msgstr ""
 "X-Generator: Weblate 3.11.3\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:39+0000\n"
 
-#: ../plugins/phone/CallForwarding.qml:240
-msgid "Cancel"
-msgstr "መሰረዣ"
+#. TRANSLATORS: This string will be truncated on smaller displays.
+#: ../plugins/phone/CallForwardItem.qml:157
+#: ../plugins/phone/CallForwardItem.qml:202
+msgid "Forward to"
+msgstr "ወደ ፊት ወደ"
 
-#: ../plugins/phone/CallForwarding.qml:253
-msgid "Set"
-msgstr "ማሰናጃ"
+#: ../plugins/phone/CallForwardItem.qml:171
+msgid "Enter a number"
+msgstr "ቁጥር ያስገቡ"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../plugins/phone/PageComponent.qml:32
-#: ../build/po/settings.js:250
-msgid "Phone"
-msgstr "ስልክ"
-
-#: ../plugins/phone/CallForwarding.qml:305
-msgid "OK"
-msgstr "እሺ"
+#: ../plugins/phone/CallForwardItem.qml:218
+msgid "Call forwarding can’t be changed right now."
+msgstr ""
 
 #: ../plugins/phone/CallForwarding.qml:45 ../plugins/phone/MultiSim.qml:54
 #: ../plugins/phone/NoSims.qml:28 ../plugins/phone/SingleSim.qml:42
@@ -77,6 +73,14 @@ msgstr "የ ሞደም አስተዳዳሪ አልተገኘም"
 msgid "Contacts…"
 msgstr ""
 
+#: ../plugins/phone/CallForwarding.qml:240
+msgid "Cancel"
+msgstr "መሰረዣ"
+
+#: ../plugins/phone/CallForwarding.qml:253
+msgid "Set"
+msgstr "ማሰናጃ"
+
 #: ../plugins/phone/CallForwarding.qml:274
 msgid "Please select a phone number"
 msgstr "እባክዎን የ ስልክ ቁጥር ይምረጡ"
@@ -93,6 +97,10 @@ msgstr ""
 msgid "Contact not associated with any phone number."
 msgstr ""
 
+#: ../plugins/phone/CallForwarding.qml:305
+msgid "OK"
+msgstr "እሺ"
+
 #: ../plugins/phone/CallForwarding.qml:382
 msgid "All calls"
 msgstr "ሁሉንም ጥሪ"
@@ -105,20 +113,6 @@ msgstr "የ ስልክ ጥሪዎች:"
 #: ../plugins/phone/CallForwarding.qml:386
 msgid "Off"
 msgstr "ማጥፊያ"
-
-#. TRANSLATORS: This string will be truncated on smaller displays.
-#: ../plugins/phone/CallForwardItem.qml:157
-#: ../plugins/phone/CallForwardItem.qml:202
-msgid "Forward to"
-msgstr "ወደ ፊት ወደ"
-
-#: ../plugins/phone/CallForwardItem.qml:171
-msgid "Enter a number"
-msgstr "ቁጥር ያስገቡ"
-
-#: ../plugins/phone/CallForwardItem.qml:218
-msgid "Call forwarding can’t be changed right now."
-msgstr ""
 
 #: ../plugins/phone/CallWaiting.qml:31 ../plugins/phone/CallWaiting.qml:86
 #: ../plugins/phone/MultiSim.qml:42 ../plugins/phone/NoSims.qml:34
@@ -135,6 +129,10 @@ msgstr "አዲስ ጥሪ ማስጀመር ወይንም መመለስ ያስችሎ�
 #: ../plugins/phone/MultiSim.qml:67 ../plugins/phone/NoSims.qml:42
 msgid "Services"
 msgstr "አገልግሎቶች"
+
+#: ../plugins/phone/PageComponent.qml:32
+msgid "Phone"
+msgstr "ስልክ"
 
 #: ../plugins/phone/PageComponent.qml:102
 #, fuzzy
@@ -160,43 +158,26 @@ msgstr "%1 ግልጋሎቶች"
 msgid "SIM"
 msgstr "ሲም"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:10
-msgid "phone"
-msgstr "ስልክ"
+#~ msgid "phone"
+#~ msgstr "ስልክ"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:254
-msgid "services"
-msgstr "ግልጋሎቶች"
+#~ msgid "services"
+#~ msgstr "ግልጋሎቶች"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:256
-msgid "forwarding"
-msgstr "ወደ ፊት ማስተላለፊያ"
+#~ msgid "forwarding"
+#~ msgstr "ወደ ፊት ማስተላለፊያ"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:258
-msgid "waiting"
-msgstr "በ መጠበቅ ላይ"
+#~ msgid "waiting"
+#~ msgstr "በ መጠበቅ ላይ"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:260
-msgid "call"
-msgstr "ጥሪ"
+#~ msgid "call"
+#~ msgstr "ጥሪ"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:262
-msgid "dialpad"
-msgstr "መደወያ"
+#~ msgid "dialpad"
+#~ msgstr "መደወያ"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:264
-msgid "shortcuts"
-msgstr "አቋራጮች"
+#~ msgid "shortcuts"
+#~ msgstr "አቋራጮች"
 
-#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
-#: ../build/po/settings.js:266
-msgid "numbers"
-msgstr "ቁጥሮች"
-
+#~ msgid "numbers"
+#~ msgstr "ቁጥሮች"
