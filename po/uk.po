@@ -9,8 +9,8 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-phone\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 16:30+0000\n"
-"PO-Revision-Date: 2023-01-14 17:51+0000\n"
-"Last-Translator: Sergii Horichenko <m@sgg.im>\n"
+"PO-Revision-Date: 2023-01-15 18:48+0000\n"
+"Last-Translator: Dan <denqwerta@gmail.com>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings-phone/uk/>\n"
 "Language: uk\n"
@@ -99,7 +99,7 @@ msgstr "Контакт не пов'язаний з жодним номером �
 
 #: ../plugins/phone/CallForwarding.qml:305
 msgid "OK"
-msgstr "Добре"
+msgstr "ОК"
 
 #: ../plugins/phone/CallForwarding.qml:382
 msgid "All calls"
