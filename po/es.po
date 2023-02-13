@@ -8,40 +8,40 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-phone\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 16:30+0000\n"
-"PO-Revision-Date: 2021-03-15 11:27+0000\n"
-"Last-Translator: Josué <j2g2rp@gmail.com>\n"
-"Language-Team: Spanish <https://translate.ubports.com/projects/ubports/"
-"system-settings/es/>\n"
+"PO-Revision-Date: 2023-02-14 22:39+0000\n"
+"Last-Translator: Adolfo Jayme Barrientos <fitojb@ubuntu.com>\n"
+"Language-Team: Spanish <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings-phone/es/>\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 3.11.3\n"
+"X-Generator: Weblate 4.16-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
 #. TRANSLATORS: This string will be truncated on smaller displays.
 #: ../plugins/phone/CallForwardItem.qml:157
 #: ../plugins/phone/CallForwardItem.qml:202
 msgid "Forward to"
-msgstr "Reenviar a"
+msgstr "Desviar a"
 
 #: ../plugins/phone/CallForwardItem.qml:171
 msgid "Enter a number"
-msgstr "Escriba un número"
+msgstr "Introduzca un número"
 
 #: ../plugins/phone/CallForwardItem.qml:218
 msgid "Call forwarding can’t be changed right now."
-msgstr "El desvío de llamada no puede cambiarse ahora mismo."
+msgstr "El desvío de llamadas no puede cambiarse ahora mismo."
 
 #: ../plugins/phone/CallForwarding.qml:45 ../plugins/phone/MultiSim.qml:54
 #: ../plugins/phone/NoSims.qml:28 ../plugins/phone/SingleSim.qml:42
 msgid "Call forwarding"
-msgstr "Desvío de llamada"
+msgstr "Desvío de llamadas"
 
 #: ../plugins/phone/CallForwarding.qml:131
 msgid "Forward every incoming call"
-msgstr "Reenviar todas las llamadas entrantes"
+msgstr "Desviar todas las llamadas entrantes"
 
 #: ../plugins/phone/CallForwarding.qml:146
 msgid "Redirects all phone calls to another number."
@@ -49,23 +49,23 @@ msgstr "Redirige todas las llamadas telefónicas a otro número."
 
 #: ../plugins/phone/CallForwarding.qml:158
 msgid "Call forwarding status can’t be checked "
-msgstr "No se puede comprobar el estado del desvío de llamada "
+msgstr "No se puede comprobar el estado del desvío de llamadas "
 
 #: ../plugins/phone/CallForwarding.qml:166
 msgid "Forward incoming calls when:"
-msgstr "Reenviar las llamadas entrantes cuando:"
+msgstr "Desviar las llamadas entrantes cuando:"
 
 #: ../plugins/phone/CallForwarding.qml:175
 msgid "I’m on another call"
-msgstr "Estoy en otra llamada"
+msgstr "Esté en otra llamada"
 
 #: ../plugins/phone/CallForwarding.qml:186
 msgid "I don’t answer"
-msgstr "No respondo"
+msgstr "No responda"
 
 #: ../plugins/phone/CallForwarding.qml:197
 msgid "My phone is unreachable"
-msgstr "Mi teléfono no está localizable"
+msgstr "Mi teléfono esté inubicable"
 
 #: ../plugins/phone/CallForwarding.qml:227
 msgid "Contacts…"
@@ -81,7 +81,7 @@ msgstr "Definir"
 
 #: ../plugins/phone/CallForwarding.qml:274
 msgid "Please select a phone number"
-msgstr "Por favor seleccione un número de teléfono"
+msgstr "Seleccione un número telefónico"
 
 #: ../plugins/phone/CallForwarding.qml:283
 msgid "Numbers"
@@ -89,7 +89,7 @@ msgstr "Números"
 
 #: ../plugins/phone/CallForwarding.qml:302
 msgid "Could not forward to this contact"
-msgstr "No se puede reenviar a este contacto"
+msgstr "No se puede desviar a este contacto"
 
 #: ../plugins/phone/CallForwarding.qml:303
 msgid "Contact not associated with any phone number."
@@ -150,7 +150,7 @@ msgstr "Llamada"
 #: ../plugins/phone/Services.qml:36 ../plugins/phone/SingleSim.qml:55
 #, qt-format
 msgid "%1 Services"
-msgstr "Servicios %1"
+msgstr "Servicios de %1"
 
 #: ../plugins/phone/SingleSim.qml:29
 msgid "SIM"
