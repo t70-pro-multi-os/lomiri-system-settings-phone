@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-phone\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 16:30+0000\n"
-"PO-Revision-Date: 2023-02-22 13:38+0000\n"
+"PO-Revision-Date: 2023-02-23 00:29+0000\n"
 "Last-Translator: Heimen Stoffels <vistausss@fastmail.com>\n"
 "Language-Team: Dutch <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings-phone/nl/>\n"
@@ -89,7 +89,7 @@ msgstr "Nummers"
 
 #: ../plugins/phone/CallForwarding.qml:302
 msgid "Could not forward to this contact"
-msgstr "Kan niet doorschakelen naar deze contactpersoon"
+msgstr "Het doorschakelen is mislukt"
 
 #: ../plugins/phone/CallForwarding.qml:303
 msgid "Contact not associated with any phone number."
@@ -123,7 +123,7 @@ msgid ""
 "between them"
 msgstr ""
 "Hiermee kun je een nieuwe oproep beantwoorden of starten terwijl je in "
-"gesprek bent, en ertussen schakelen"
+"gesprek bent en ertussen schakelen"
 
 #: ../plugins/phone/MultiSim.qml:67 ../plugins/phone/NoSims.qml:42
 msgid "Services"
