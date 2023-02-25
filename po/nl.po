@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-phone\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 16:30+0000\n"
-"PO-Revision-Date: 2023-02-24 12:37+0000\n"
+"PO-Revision-Date: 2023-02-27 18:39+0000\n"
 "Last-Translator: Heimen Stoffels <vistausss@fastmail.com>\n"
 "Language-Team: Dutch <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings-phone/nl/>\n"
@@ -85,7 +85,7 @@ msgstr "Kies een telefoonnummer"
 
 #: ../plugins/phone/CallForwarding.qml:283
 msgid "Numbers"
-msgstr "Nummers"
+msgstr "Getallen"
 
 #: ../plugins/phone/CallForwarding.qml:302
 msgid "Could not forward to this contact"
