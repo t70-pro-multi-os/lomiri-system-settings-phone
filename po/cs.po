@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-phone\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 16:30+0000\n"
-"PO-Revision-Date: 2023-03-28 16:39+0000\n"
+"PO-Revision-Date: 2023-04-02 03:45+0000\n"
 "Last-Translator: Jozef Mlich <jmlich83@gmail.com>\n"
 "Language-Team: Czech <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings-phone/cs/>\n"
@@ -81,7 +81,7 @@ msgstr "Vybrat"
 
 #: ../plugins/phone/CallForwarding.qml:274
 msgid "Please select a phone number"
-msgstr "Zvolte telefonní číslo"
+msgstr "Prosím vyberte telefonní číslo"
 
 #: ../plugins/phone/CallForwarding.qml:283
 msgid "Numbers"
