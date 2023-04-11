@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-phone\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 16:30+0000\n"
-"PO-Revision-Date: 2023-04-11 19:48+0000\n"
+"PO-Revision-Date: 2023-04-11 20:27+0000\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings-phone/ka/>\n"
@@ -23,7 +23,7 @@ msgstr ""
 #: ../plugins/phone/CallForwardItem.qml:157
 #: ../plugins/phone/CallForwardItem.qml:202
 msgid "Forward to"
-msgstr ""
+msgstr "გადაგზავნა"
 
 #: ../plugins/phone/CallForwardItem.qml:171
 msgid "Enter a number"
@@ -36,7 +36,7 @@ msgstr ""
 #: ../plugins/phone/CallForwarding.qml:45 ../plugins/phone/MultiSim.qml:54
 #: ../plugins/phone/NoSims.qml:28 ../plugins/phone/SingleSim.qml:42
 msgid "Call forwarding"
-msgstr ""
+msgstr "ზარის გადამისამართება"
 
 #: ../plugins/phone/CallForwarding.qml:131
 msgid "Forward every incoming call"
@@ -52,7 +52,7 @@ msgstr ""
 
 #: ../plugins/phone/CallForwarding.qml:166
 msgid "Forward incoming calls when:"
-msgstr ""
+msgstr "შემომავალი ზარების გადამისამართების პირობა:"
 
 #: ../plugins/phone/CallForwarding.qml:175
 msgid "I’m on another call"
@@ -64,7 +64,7 @@ msgstr ""
 
 #: ../plugins/phone/CallForwarding.qml:197
 msgid "My phone is unreachable"
-msgstr ""
+msgstr "ჩემი ტელეფონი ხელმიუწვდომელია"
 
 #: ../plugins/phone/CallForwarding.qml:227
 msgid "Contacts…"
@@ -76,7 +76,7 @@ msgstr "გაუქმება"
 
 #: ../plugins/phone/CallForwarding.qml:253
 msgid "Set"
-msgstr ""
+msgstr "დაყენება"
 
 #: ../plugins/phone/CallForwarding.qml:274
 msgid "Please select a phone number"
@@ -96,15 +96,15 @@ msgstr ""
 
 #: ../plugins/phone/CallForwarding.qml:305
 msgid "OK"
-msgstr ""
+msgstr "დიახ"
 
 #: ../plugins/phone/CallForwarding.qml:382
 msgid "All calls"
-msgstr ""
+msgstr "ყველა ზარი"
 
 #: ../plugins/phone/CallForwarding.qml:384
 msgid "Some calls"
-msgstr ""
+msgstr "ზოგიერთი ზარი"
 
 #: ../plugins/phone/CallForwarding.qml:386
 msgid "Off"
@@ -114,7 +114,7 @@ msgstr "გამორთ"
 #: ../plugins/phone/MultiSim.qml:42 ../plugins/phone/NoSims.qml:34
 #: ../plugins/phone/SingleSim.qml:34
 msgid "Call waiting"
-msgstr ""
+msgstr "ზარის მოლოდინი"
 
 #: ../plugins/phone/CallWaiting.qml:101
 msgid ""
@@ -124,7 +124,7 @@ msgstr ""
 
 #: ../plugins/phone/MultiSim.qml:67 ../plugins/phone/NoSims.qml:42
 msgid "Services"
-msgstr ""
+msgstr "სერვისები"
 
 #: ../plugins/phone/PageComponent.qml:32
 msgid "Phone"
@@ -132,7 +132,7 @@ msgstr "ტელეფონი"
 
 #: ../plugins/phone/PageComponent.qml:102
 msgid "Dialpad tones"
-msgstr ""
+msgstr "ციფერბლატის ხმა"
 
 #: ../plugins/phone/ServiceInfo.qml:109
 #, qt-format
@@ -147,8 +147,8 @@ msgstr "ზარი"
 #: ../plugins/phone/Services.qml:36 ../plugins/phone/SingleSim.qml:55
 #, qt-format
 msgid "%1 Services"
-msgstr ""
+msgstr "%1 სერვსი"
 
 #: ../plugins/phone/SingleSim.qml:29
 msgid "SIM"
-msgstr ""
+msgstr "SIM"
