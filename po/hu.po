@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-phone\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 16:30+0000\n"
-"PO-Revision-Date: 2023-04-14 17:36+0000\n"
+"PO-Revision-Date: 2023-04-22 12:47+0000\n"
 "Last-Translator: Lundrin <berenyi.vilmos@tutanota.com>\n"
 "Language-Team: Hungarian <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings-phone/hu/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.17-dev\n"
+"X-Generator: Weblate 4.18-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #. TRANSLATORS: This string will be truncated on smaller displays.
@@ -73,11 +73,11 @@ msgstr "Névjegyek…"
 
 #: ../plugins/phone/CallForwarding.qml:240
 msgid "Cancel"
-msgstr "Mégsem"
+msgstr "Mégse"
 
 #: ../plugins/phone/CallForwarding.qml:253
 msgid "Set"
-msgstr "Beállítás"
+msgstr "Beállít"
 
 #: ../plugins/phone/CallForwarding.qml:274
 msgid "Please select a phone number"
