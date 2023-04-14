@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-phone\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 16:30+0000\n"
-"PO-Revision-Date: 2021-01-28 22:27+0000\n"
-"Last-Translator: Adam <padamyno@gmail.com>\n"
-"Language-Team: Hungarian <https://translate.ubports.com/projects/ubports/"
-"system-settings/hu/>\n"
+"PO-Revision-Date: 2023-04-14 17:36+0000\n"
+"Last-Translator: Lundrin <berenyi.vilmos@tutanota.com>\n"
+"Language-Team: Hungarian <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings-phone/hu/>\n"
 "Language: hu\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 3.11.3\n"
+"X-Generator: Weblate 4.17-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #. TRANSLATORS: This string will be truncated on smaller displays.
@@ -32,7 +32,7 @@ msgstr "Szám megadása"
 
 #: ../plugins/phone/CallForwardItem.qml:218
 msgid "Call forwarding can’t be changed right now."
-msgstr ""
+msgstr "A hívástovábbítás jelenleg nem változtatható meg."
 
 #: ../plugins/phone/CallForwarding.qml:45 ../plugins/phone/MultiSim.qml:54
 #: ../plugins/phone/NoSims.qml:28 ../plugins/phone/SingleSim.qml:42
@@ -41,37 +41,35 @@ msgstr "Hívástovábbítás"
 
 #: ../plugins/phone/CallForwarding.qml:131
 msgid "Forward every incoming call"
-msgstr ""
+msgstr "Összes bejövő hívás továbbítása"
 
 #: ../plugins/phone/CallForwarding.qml:146
 msgid "Redirects all phone calls to another number."
-msgstr ""
+msgstr "Minden hívást átirányít egy másik számra."
 
 #: ../plugins/phone/CallForwarding.qml:158
 msgid "Call forwarding status can’t be checked "
-msgstr ""
+msgstr "Hívástovábbítás státusza jelenleg nem ellenőrizhető. "
 
 #: ../plugins/phone/CallForwarding.qml:166
-#, fuzzy
 msgid "Forward incoming calls when:"
-msgstr "Kimenő hívásokhoz használja:"
+msgstr "Bejövő hívás továbbítása ekkor:"
 
 #: ../plugins/phone/CallForwarding.qml:175
 msgid "I’m on another call"
-msgstr ""
+msgstr "Másik hívásban vagyok"
 
 #: ../plugins/phone/CallForwarding.qml:186
 msgid "I don’t answer"
-msgstr ""
+msgstr "Nem veszem fel"
 
 #: ../plugins/phone/CallForwarding.qml:197
-#, fuzzy
 msgid "My phone is unreachable"
-msgstr "ModemManager nem elérhető"
+msgstr "A telefonom nem elérhető"
 
 #: ../plugins/phone/CallForwarding.qml:227
 msgid "Contacts…"
-msgstr ""
+msgstr "Névjegyek…"
 
 #: ../plugins/phone/CallForwarding.qml:240
 msgid "Cancel"
@@ -91,25 +89,23 @@ msgstr "Telefonszámok"
 
 #: ../plugins/phone/CallForwarding.qml:302
 msgid "Could not forward to this contact"
-msgstr ""
+msgstr "Sikertelen továbbítás erre a névjegyre"
 
 #: ../plugins/phone/CallForwarding.qml:303
 msgid "Contact not associated with any phone number."
-msgstr ""
+msgstr "Névjegy nem rendelkezik telefonszámmal."
 
 #: ../plugins/phone/CallForwarding.qml:305
 msgid "OK"
 msgstr "OK"
 
 #: ../plugins/phone/CallForwarding.qml:382
-#, fuzzy
 msgid "All calls"
-msgstr "hívás"
+msgstr "Minden hívás"
 
 #: ../plugins/phone/CallForwarding.qml:384
-#, fuzzy
 msgid "Some calls"
-msgstr "Hívások:"
+msgstr "Néhány hívás"
 
 #: ../plugins/phone/CallForwarding.qml:386
 msgid "Off"
@@ -138,7 +134,6 @@ msgid "Phone"
 msgstr "Telefon"
 
 #: ../plugins/phone/PageComponent.qml:102
-#, fuzzy
 msgid "Dialpad tones"
 msgstr "Tárcsázó hangok"
 
