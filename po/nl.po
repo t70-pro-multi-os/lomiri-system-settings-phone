@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-phone\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 16:30+0000\n"
-"PO-Revision-Date: 2023-02-27 18:39+0000\n"
+"PO-Revision-Date: 2023-05-03 07:31+0000\n"
 "Last-Translator: Heimen Stoffels <vistausss@fastmail.com>\n"
 "Language-Team: Dutch <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings-phone/nl/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.16-dev\n"
+"X-Generator: Weblate 4.18-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #. TRANSLATORS: This string will be truncated on smaller displays.
@@ -32,7 +32,7 @@ msgstr "Voer een nummer in"
 
 #: ../plugins/phone/CallForwardItem.qml:218
 msgid "Call forwarding can’t be changed right now."
-msgstr "Kan de instelling 'gesprekken doorsturen' niet aanpassen."
+msgstr "Gespreksdoorschakeling kan niet worden gewijzigd."
 
 #: ../plugins/phone/CallForwarding.qml:45 ../plugins/phone/MultiSim.qml:54
 #: ../plugins/phone/NoSims.qml:28 ../plugins/phone/SingleSim.qml:42
@@ -41,7 +41,7 @@ msgstr "Gespreksdoorschakeling"
 
 #: ../plugins/phone/CallForwarding.qml:131
 msgid "Forward every incoming call"
-msgstr "Elke inkomende oproep doorschakelen"
+msgstr "Inkomende oproepen doorschakelen"
 
 #: ../plugins/phone/CallForwarding.qml:146
 msgid "Redirects all phone calls to another number."
@@ -49,7 +49,7 @@ msgstr "Schakel alle oproepen door naar een ander nummer."
 
 #: ../plugins/phone/CallForwarding.qml:158
 msgid "Call forwarding status can’t be checked "
-msgstr "Kan de status van 'gesprek doorsturen' niet opvragen "
+msgstr "De gespreksdoorschakelingsstatus kan niet worden opgevraagd "
 
 #: ../plugins/phone/CallForwarding.qml:166
 msgid "Forward incoming calls when:"
@@ -57,15 +57,15 @@ msgstr "Inkomende oproepen doorschakelen als:"
 
 #: ../plugins/phone/CallForwarding.qml:175
 msgid "I’m on another call"
-msgstr "Ik in gesprek ben"
+msgstr "ik in gesprek ben"
 
 #: ../plugins/phone/CallForwarding.qml:186
 msgid "I don’t answer"
-msgstr "Ik niet opneem"
+msgstr "ik niet opneem"
 
 #: ../plugins/phone/CallForwarding.qml:197
 msgid "My phone is unreachable"
-msgstr "Mijn telefoon onbereikbaar is"
+msgstr "mijn telefoon onbereikbaar is"
 
 #: ../plugins/phone/CallForwarding.qml:227
 msgid "Contacts…"
