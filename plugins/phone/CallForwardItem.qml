@@ -22,7 +22,7 @@ import QtQuick 2.4
 import Lomiri.Components 1.3
 import Lomiri.Components.ListItems 1.3 as ListItem
 import Lomiri.Components.Themes.Ambiance 0.1
-import MeeGo.QOfono 0.2
+import QOfono 0.2
 import "callForwardingUtils.js" as Utils
 import "i18nd.js" as I18nd
 
