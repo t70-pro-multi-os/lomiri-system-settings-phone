@@ -19,7 +19,7 @@
 */
 import QtQuick 2.4
 import GSettings 1.0
-import MeeGo.QOfono 0.2
+import QOfono 0.2
 
 Item {
     property alias netReg: netReg
