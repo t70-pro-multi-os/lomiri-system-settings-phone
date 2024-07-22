@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-phone\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 16:30+0000\n"
-"PO-Revision-Date: 2020-11-23 18:30+0000\n"
+"PO-Revision-Date: 2024-07-29 12:09+0000\n"
 "Last-Translator: Jiri Grönroos <jiri.gronroos@iki.fi>\n"
-"Language-Team: Finnish <https://translate.ubports.com/projects/ubports/"
-"system-settings/fi/>\n"
+"Language-Team: Finnish <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings-phone/fi/>\n"
 "Language: fi\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 3.11.3\n"
+"X-Generator: Weblate 5.7-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #. TRANSLATORS: This string will be truncated on smaller displays.
@@ -97,7 +97,7 @@ msgstr "Yhteystietoa ei ole yhdistetty mihinkään puhelinnumeroon."
 
 #: ../plugins/phone/CallForwarding.qml:305
 msgid "OK"
-msgstr "Selvä"
+msgstr "OK"
 
 #: ../plugins/phone/CallForwarding.qml:382
 msgid "All calls"
@@ -135,7 +135,7 @@ msgstr "Puhelin"
 
 #: ../plugins/phone/PageComponent.qml:102
 msgid "Dialpad tones"
-msgstr "Valintanäppäinten äänet"
+msgstr "Näppäinäänet"
 
 #: ../plugins/phone/ServiceInfo.qml:109
 #, qt-format
@@ -144,7 +144,7 @@ msgstr "Viimeksi soitettu %1"
 
 #: ../plugins/phone/ServiceInfo.qml:119
 msgid "Call"
-msgstr "Soita"
+msgstr "Puhelu"
 
 #. TRANSLATORS: %1 is the name of the (network) carrier
 #: ../plugins/phone/Services.qml:36 ../plugins/phone/SingleSim.qml:55
