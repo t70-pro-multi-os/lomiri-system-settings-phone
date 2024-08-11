@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-phone\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 16:30+0000\n"
-"PO-Revision-Date: 2024-08-06 14:39+0000\n"
+"PO-Revision-Date: 2024-08-14 12:07+0000\n"
 "Last-Translator: umesaburo sagawa <atowa-notonare-yamatonare427@pm.me>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings-phone/ja/>\n"
@@ -32,7 +32,7 @@ msgstr "番号を入力"
 
 #: ../plugins/phone/CallForwardItem.qml:218
 msgid "Call forwarding can’t be changed right now."
-msgstr ""
+msgstr "電話転送は現在変更できません。"
 
 #: ../plugins/phone/CallForwarding.qml:45 ../plugins/phone/MultiSim.qml:54
 #: ../plugins/phone/NoSims.qml:28 ../plugins/phone/SingleSim.qml:42
@@ -49,7 +49,7 @@ msgstr "全ての着信を他の番号に転送します。"
 
 #: ../plugins/phone/CallForwarding.qml:158
 msgid "Call forwarding status can’t be checked "
-msgstr ""
+msgstr "転送電話の状態が確認できません "
 
 #: ../plugins/phone/CallForwarding.qml:166
 msgid "Forward incoming calls when:"
@@ -57,11 +57,11 @@ msgstr "着信電話を転送する:"
 
 #: ../plugins/phone/CallForwarding.qml:175
 msgid "I’m on another call"
-msgstr ""
+msgstr "別の電話中です"
 
 #: ../plugins/phone/CallForwarding.qml:186
 msgid "I don’t answer"
-msgstr ""
+msgstr "答えられません"
 
 #: ../plugins/phone/CallForwarding.qml:197
 msgid "My phone is unreachable"
@@ -69,7 +69,7 @@ msgstr "電話は繋がりません"
 
 #: ../plugins/phone/CallForwarding.qml:227
 msgid "Contacts…"
-msgstr ""
+msgstr "コンタクト…"
 
 #: ../plugins/phone/CallForwarding.qml:240
 msgid "Cancel"
@@ -80,21 +80,20 @@ msgid "Set"
 msgstr "セット"
 
 #: ../plugins/phone/CallForwarding.qml:274
-#, fuzzy
 msgid "Please select a phone number"
-msgstr "電話番号"
+msgstr "電話番号を選択してください"
 
 #: ../plugins/phone/CallForwarding.qml:283
 msgid "Numbers"
-msgstr ""
+msgstr "ナンバー"
 
 #: ../plugins/phone/CallForwarding.qml:302
 msgid "Could not forward to this contact"
-msgstr ""
+msgstr "この連絡先に転送できませんでした"
 
 #: ../plugins/phone/CallForwarding.qml:303
 msgid "Contact not associated with any phone number."
-msgstr ""
+msgstr "どの電話番号とも関連性のない連絡先。"
 
 #: ../plugins/phone/CallForwarding.qml:305
 msgid "OK"
