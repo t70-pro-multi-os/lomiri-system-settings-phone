@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-phone\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 16:30+0000\n"
-"PO-Revision-Date: 2020-08-08 18:44+0000\n"
-"Last-Translator: satriocode <satrioismail52@gmail.com>\n"
-"Language-Team: Indonesian <https://translate.ubports.com/projects/ubports/"
-"system-settings/id/>\n"
+"PO-Revision-Date: 2025-03-17 15:58+0000\n"
+"Last-Translator: Wachid Adi Nugroho <wachidadinugroho.maya@gmail.com>\n"
+"Language-Team: Indonesian <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings-phone/id/>\n"
 "Language: id\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 3.11.3\n"
+"X-Generator: Weblate 5.11-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #. TRANSLATORS: This string will be truncated on smaller displays.
@@ -97,7 +97,7 @@ msgstr "Kontak tidak terkait dengan semua nomor telepon."
 
 #: ../plugins/phone/CallForwarding.qml:305
 msgid "OK"
-msgstr "OKE"
+msgstr "Oke"
 
 #: ../plugins/phone/CallForwarding.qml:382
 msgid "All calls"
