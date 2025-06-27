@@ -8,17 +8,17 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-phone\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 16:30+0000\n"
-"PO-Revision-Date: 2020-02-17 19:40+0000\n"
-"Last-Translator: Riccardo Riccio <rickyriccio@tiscali.it>\n"
-"Language-Team: Slovenian <https://translate.ubports.com/projects/ubports/"
-"system-settings/sl/>\n"
+"PO-Revision-Date: 2025-06-28 18:47+0000\n"
+"Last-Translator: Capsia Tech <oyqddksr@emlhub.com>\n"
+"Language-Team: Slovenian <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings-phone/sl/>\n"
 "Language: sl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=n%100==1 ? 0 : n%100==2 ? 1 : n%100==3 || "
 "n%100==4 ? 2 : 3;\n"
-"X-Generator: Weblate 3.8\n"
+"X-Generator: Weblate 5.13-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
 #. TRANSLATORS: This string will be truncated on smaller displays.
@@ -83,14 +83,12 @@ msgid "Set"
 msgstr "Nastavi"
 
 #: ../plugins/phone/CallForwarding.qml:274
-#, fuzzy
 msgid "Please select a phone number"
-msgstr "Telefonska številka"
+msgstr "Prosim izberite telefonsko številko"
 
 #: ../plugins/phone/CallForwarding.qml:283
-#, fuzzy
 msgid "Numbers"
-msgstr "številke"
+msgstr "Številke"
 
 #: ../plugins/phone/CallForwarding.qml:302
 msgid "Could not forward to this contact"
@@ -152,7 +150,7 @@ msgstr "Zadnji klic %1"
 
 #: ../plugins/phone/ServiceInfo.qml:119
 msgid "Call"
-msgstr "Klic"
+msgstr "Kliči"
 
 #. TRANSLATORS: %1 is the name of the (network) carrier
 #: ../plugins/phone/Services.qml:36 ../plugins/phone/SingleSim.qml:55
