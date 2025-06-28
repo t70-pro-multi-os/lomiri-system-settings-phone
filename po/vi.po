@@ -8,124 +8,126 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-phone\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 16:30+0000\n"
-"PO-Revision-Date: 2020-06-16 19:14+0000\n"
-"Last-Translator: Phu1237 <phuvip867@gmail.com>\n"
-"Language-Team: Vietnamese <https://translate.ubports.com/projects/ubports/"
-"system-settings/vi/>\n"
+"PO-Revision-Date: 2025-06-28 18:47+0000\n"
+"Last-Translator: phmqXPD <phmq.xpd@gmail.com>\n"
+"Language-Team: Vietnamese <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings-phone/vi/>\n"
 "Language: vi\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 3.11.3\n"
+"X-Generator: Weblate 5.13-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:42+0000\n"
 
 #. TRANSLATORS: This string will be truncated on smaller displays.
 #: ../plugins/phone/CallForwardItem.qml:157
 #: ../plugins/phone/CallForwardItem.qml:202
 msgid "Forward to"
-msgstr ""
+msgstr "Chuyển đến"
 
 #: ../plugins/phone/CallForwardItem.qml:171
 msgid "Enter a number"
-msgstr ""
+msgstr "Nhập số điện thoại"
 
 #: ../plugins/phone/CallForwardItem.qml:218
 msgid "Call forwarding can’t be changed right now."
-msgstr ""
+msgstr "Chuyển tiếp cuộc gọi không thể thay đổi lúc này."
 
 #: ../plugins/phone/CallForwarding.qml:45 ../plugins/phone/MultiSim.qml:54
 #: ../plugins/phone/NoSims.qml:28 ../plugins/phone/SingleSim.qml:42
 msgid "Call forwarding"
-msgstr ""
+msgstr "Chuyển tiếp cuộc gọi"
 
 #: ../plugins/phone/CallForwarding.qml:131
 msgid "Forward every incoming call"
-msgstr ""
+msgstr "Chuyển tiếp bất kỳ cuộc gọi đến"
 
 #: ../plugins/phone/CallForwarding.qml:146
 msgid "Redirects all phone calls to another number."
-msgstr ""
+msgstr "Chuyển hướng tất cả cuộc gọi điện thoại đến một số khác."
 
 #: ../plugins/phone/CallForwarding.qml:158
 msgid "Call forwarding status can’t be checked "
-msgstr ""
+msgstr "Không thể kiểm tra trạng thái chuyển tiếp cuộc gọi "
 
 #: ../plugins/phone/CallForwarding.qml:166
 msgid "Forward incoming calls when:"
-msgstr ""
+msgstr "Chuyển tiếp cuộc gọi đến khi:"
 
 #: ../plugins/phone/CallForwarding.qml:175
 msgid "I’m on another call"
-msgstr ""
+msgstr "Tôi đang có một cuộc gọi khác"
 
 #: ../plugins/phone/CallForwarding.qml:186
 msgid "I don’t answer"
-msgstr ""
+msgstr "Tôi không trả lời cuộc gọi"
 
 #: ../plugins/phone/CallForwarding.qml:197
 msgid "My phone is unreachable"
-msgstr ""
+msgstr "Điện thoại của tôi không liên lạc được"
 
 #: ../plugins/phone/CallForwarding.qml:227
 msgid "Contacts…"
-msgstr ""
+msgstr "Liên hệ…"
 
 #: ../plugins/phone/CallForwarding.qml:240
 msgid "Cancel"
-msgstr "Huỷ bỏ"
+msgstr "Hủy bỏ"
 
 #: ../plugins/phone/CallForwarding.qml:253
 msgid "Set"
-msgstr "Cài đặt"
+msgstr "Đặt"
 
 #: ../plugins/phone/CallForwarding.qml:274
 msgid "Please select a phone number"
-msgstr ""
+msgstr "Vui lòng chọn số điện thoại"
 
 #: ../plugins/phone/CallForwarding.qml:283
 msgid "Numbers"
-msgstr ""
+msgstr "Số"
 
 #: ../plugins/phone/CallForwarding.qml:302
 msgid "Could not forward to this contact"
-msgstr ""
+msgstr "Không thể chuyển tiếp đến liên hệ này"
 
 #: ../plugins/phone/CallForwarding.qml:303
 msgid "Contact not associated with any phone number."
-msgstr ""
+msgstr "Liên hệ không được liên kết với bất kỳ số điện thoại nào."
 
 #: ../plugins/phone/CallForwarding.qml:305
 msgid "OK"
-msgstr "Chấp nhận"
+msgstr "Ô kê"
 
 #: ../plugins/phone/CallForwarding.qml:382
 msgid "All calls"
-msgstr ""
+msgstr "Tất cả cuộc gọi"
 
 #: ../plugins/phone/CallForwarding.qml:384
 msgid "Some calls"
-msgstr ""
+msgstr "Một vài cuộc gọi"
 
 #: ../plugins/phone/CallForwarding.qml:386
 msgid "Off"
-msgstr ""
+msgstr "Tắt"
 
 #: ../plugins/phone/CallWaiting.qml:31 ../plugins/phone/CallWaiting.qml:86
 #: ../plugins/phone/MultiSim.qml:42 ../plugins/phone/NoSims.qml:34
 #: ../plugins/phone/SingleSim.qml:34
 msgid "Call waiting"
-msgstr ""
+msgstr "Cuộc gọi chờ"
 
 #: ../plugins/phone/CallWaiting.qml:101
 msgid ""
 "Lets you answer or start a new call while on another call, and switch "
 "between them"
 msgstr ""
+"Cho phép bạn trả lời hoặc bắt đầu cuộc gọi mới khi đang có cuộc gọi khác, và "
+"chuyển đổi giữa chúng"
 
 #: ../plugins/phone/MultiSim.qml:67 ../plugins/phone/NoSims.qml:42
 msgid "Services"
-msgstr ""
+msgstr "Dịch vụ"
 
 #: ../plugins/phone/PageComponent.qml:32
 msgid "Phone"
@@ -133,23 +135,23 @@ msgstr "Điện thoại"
 
 #: ../plugins/phone/PageComponent.qml:102
 msgid "Dialpad tones"
-msgstr ""
+msgstr "Âm bàn phím quay số"
 
 #: ../plugins/phone/ServiceInfo.qml:109
 #, qt-format
 msgid "Last called %1"
-msgstr ""
+msgstr "Lần cuối gọi %1"
 
 #: ../plugins/phone/ServiceInfo.qml:119
 msgid "Call"
-msgstr ""
+msgstr "Gọi"
 
 #. TRANSLATORS: %1 is the name of the (network) carrier
 #: ../plugins/phone/Services.qml:36 ../plugins/phone/SingleSim.qml:55
 #, qt-format
 msgid "%1 Services"
-msgstr ""
+msgstr "%1 Dịch vụ"
 
 #: ../plugins/phone/SingleSim.qml:29
 msgid "SIM"
-msgstr ""
+msgstr "Thẻ SIM"
