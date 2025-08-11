@@ -9,7 +9,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 16:30+0000\n"
 "PO-Revision-Date: 2025-08-14 02:01+0000\n"
-"Last-Translator: phmqXPD <phmq.xpd@gmail.com>\n"
+"Last-Translator: \"Bảo Nam (Namm)\" <namb20994@gmail.com>\n"
 "Language-Team: Vietnamese <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings-phone/vi/>\n"
 "Language: vi\n"
@@ -28,7 +28,7 @@ msgstr "Chuyển đến"
 
 #: ../plugins/phone/CallForwardItem.qml:171
 msgid "Enter a number"
-msgstr "Nhập số điện thoại"
+msgstr "Nhập số"
 
 #: ../plugins/phone/CallForwardItem.qml:218
 msgid "Call forwarding can’t be changed right now."
@@ -37,15 +37,15 @@ msgstr "Chuyển tiếp cuộc gọi không thể thay đổi lúc này."
 #: ../plugins/phone/CallForwarding.qml:45 ../plugins/phone/MultiSim.qml:54
 #: ../plugins/phone/NoSims.qml:28 ../plugins/phone/SingleSim.qml:42
 msgid "Call forwarding"
-msgstr "Chuyển tiếp cuộc gọi"
+msgstr "Chuyển cuộc gọi"
 
 #: ../plugins/phone/CallForwarding.qml:131
 msgid "Forward every incoming call"
-msgstr "Chuyển tiếp bất kỳ cuộc gọi đến"
+msgstr "Chuyển tất cả cuộc gọi đến"
 
 #: ../plugins/phone/CallForwarding.qml:146
 msgid "Redirects all phone calls to another number."
-msgstr "Chuyển hướng tất cả cuộc gọi điện thoại đến một số khác."
+msgstr "Chuyển tất cả cuộc gọi đến sang số khác."
 
 #: ../plugins/phone/CallForwarding.qml:158
 msgid "Call forwarding status can’t be checked "
@@ -53,7 +53,7 @@ msgstr "Không thể kiểm tra trạng thái chuyển tiếp cuộc gọi "
 
 #: ../plugins/phone/CallForwarding.qml:166
 msgid "Forward incoming calls when:"
-msgstr "Chuyển tiếp cuộc gọi đến khi:"
+msgstr "Chuyển cuộc gọi đến khi:"
 
 #: ../plugins/phone/CallForwarding.qml:175
 msgid "I’m on another call"
@@ -65,7 +65,7 @@ msgstr "Tôi không trả lời cuộc gọi"
 
 #: ../plugins/phone/CallForwarding.qml:197
 msgid "My phone is unreachable"
-msgstr "Điện thoại của tôi không liên lạc được"
+msgstr "Điện thoại tôi không liên lạc được"
 
 #: ../plugins/phone/CallForwarding.qml:227
 msgid "Contacts…"
@@ -73,7 +73,7 @@ msgstr "Liên hệ…"
 
 #: ../plugins/phone/CallForwarding.qml:240
 msgid "Cancel"
-msgstr "Hủy bỏ"
+msgstr "Huỷ bỏ"
 
 #: ../plugins/phone/CallForwarding.qml:253
 msgid "Set"
@@ -85,15 +85,15 @@ msgstr "Vui lòng chọn số điện thoại"
 
 #: ../plugins/phone/CallForwarding.qml:283
 msgid "Numbers"
-msgstr "Số điện thoại"
+msgstr "Các số"
 
 #: ../plugins/phone/CallForwarding.qml:302
 msgid "Could not forward to this contact"
-msgstr "Không thể chuyển tiếp đến liên hệ này"
+msgstr "Không thể chuyển đến liên hệ này"
 
 #: ../plugins/phone/CallForwarding.qml:303
 msgid "Contact not associated with any phone number."
-msgstr "Liên hệ không được liên kết với bất kỳ số điện thoại nào."
+msgstr "Liên hệ không có số điện thoại liên kết."
 
 #: ../plugins/phone/CallForwarding.qml:305
 msgid "OK"
@@ -105,7 +105,7 @@ msgstr "Tất cả cuộc gọi"
 
 #: ../plugins/phone/CallForwarding.qml:384
 msgid "Some calls"
-msgstr "Một vài cuộc gọi"
+msgstr "Một số cuộc gọi"
 
 #: ../plugins/phone/CallForwarding.qml:386
 msgid "Off"
@@ -140,7 +140,7 @@ msgstr "Âm bàn phím quay số"
 #: ../plugins/phone/ServiceInfo.qml:109
 #, qt-format
 msgid "Last called %1"
-msgstr "Lần cuối gọi %1"
+msgstr "Gọi gần nhất %1"
 
 #: ../plugins/phone/ServiceInfo.qml:119
 msgid "Call"
@@ -150,8 +150,8 @@ msgstr "Gọi"
 #: ../plugins/phone/Services.qml:36 ../plugins/phone/SingleSim.qml:55
 #, qt-format
 msgid "%1 Services"
-msgstr "%1 Dịch vụ"
+msgstr "Dịch vụ %1"
 
 #: ../plugins/phone/SingleSim.qml:29
 msgid "SIM"
-msgstr "Thẻ SIM"
+msgstr "SIM"
