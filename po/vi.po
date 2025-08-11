@@ -9,7 +9,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 16:30+0000\n"
 "PO-Revision-Date: 2025-08-14 02:01+0000\n"
-"Last-Translator: \"Bảo Nam (Namm)\" <namb20994@gmail.com>\n"
+"Last-Translator: phmqXPD <phmq.xpd@gmail.com>\n"
 "Language-Team: Vietnamese <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings-phone/vi/>\n"
 "Language: vi\n"
@@ -73,7 +73,7 @@ msgstr "Liên hệ…"
 
 #: ../plugins/phone/CallForwarding.qml:240
 msgid "Cancel"
-msgstr "Huỷ bỏ"
+msgstr "Hủy bỏ"
 
 #: ../plugins/phone/CallForwarding.qml:253
 msgid "Set"
