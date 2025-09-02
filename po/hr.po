@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-phone\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 16:30+0000\n"
-"PO-Revision-Date: 2025-02-04 07:51+0000\n"
+"PO-Revision-Date: 2025-09-09 18:02+0000\n"
 "Last-Translator: Milo Ivir <mail@milotype.de>\n"
 "Language-Team: Croatian <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings-phone/hr/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 5.10-dev\n"
+"X-Generator: Weblate 5.14-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
 #. TRANSLATORS: This string will be truncated on smaller displays.
@@ -50,7 +50,7 @@ msgstr "Preusmjeri sve telefonske pozive na jedan drugi broj."
 
 #: ../plugins/phone/CallForwarding.qml:158
 msgid "Call forwarding status can’t be checked "
-msgstr ""
+msgstr "Stanje prosljeđivanja poziva se ne može provjeriti "
 
 #: ../plugins/phone/CallForwarding.qml:166
 msgid "Forward incoming calls when:"
@@ -58,11 +58,11 @@ msgstr "Proslijedi dolazne pozive kada:"
 
 #: ../plugins/phone/CallForwarding.qml:175
 msgid "I’m on another call"
-msgstr ""
+msgstr "Razgovaram na drugoj liniji"
 
 #: ../plugins/phone/CallForwarding.qml:186
 msgid "I don’t answer"
-msgstr ""
+msgstr "Ne odgovaram"
 
 #: ../plugins/phone/CallForwarding.qml:197
 msgid "My phone is unreachable"
@@ -70,7 +70,7 @@ msgstr "Moj telefon nije dostupan"
 
 #: ../plugins/phone/CallForwarding.qml:227
 msgid "Contacts…"
-msgstr ""
+msgstr "Kontakti …"
 
 #: ../plugins/phone/CallForwarding.qml:240
 msgid "Cancel"
@@ -116,15 +116,15 @@ msgstr "Isključeno"
 #: ../plugins/phone/MultiSim.qml:42 ../plugins/phone/NoSims.qml:34
 #: ../plugins/phone/SingleSim.qml:34
 msgid "Call waiting"
-msgstr "Pozivi na čekanju"
+msgstr "Poziv na čekanju"
 
 #: ../plugins/phone/CallWaiting.qml:101
 msgid ""
 "Lets you answer or start a new call while on another call, and switch "
 "between them"
 msgstr ""
-"Omogućava odgovaranje ili započinjanje novog poziva dok drugi već traje te "
-"prebacivanje između njih"
+"Omogućuje prihvaćanje ili pokretanje novog poziva dok je drugi poziv "
+"aktivan, uz mogućnost prebacivanja između poziva"
 
 #: ../plugins/phone/MultiSim.qml:67 ../plugins/phone/NoSims.qml:42
 msgid "Services"
@@ -135,9 +135,8 @@ msgid "Phone"
 msgstr "Telefon"
 
 #: ../plugins/phone/PageComponent.qml:102
-#, fuzzy
 msgid "Dialpad tones"
-msgstr "Prikaži zvukove"
+msgstr "Zvukovi numeričke tipkovnice"
 
 #: ../plugins/phone/ServiceInfo.qml:109
 #, qt-format
