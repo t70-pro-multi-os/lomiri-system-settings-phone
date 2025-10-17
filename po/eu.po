@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-phone\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 16:30+0000\n"
-"PO-Revision-Date: 2025-10-09 21:07+0000\n"
+"PO-Revision-Date: 2025-10-22 23:02+0000\n"
 "Last-Translator: Joana R <git@joana.click>\n"
 "Language-Team: Basque <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings-phone/eu/>\n"
@@ -45,11 +45,11 @@ msgstr "Sartzen diren dei guztiak birbidali"
 
 #: ../plugins/phone/CallForwarding.qml:146
 msgid "Redirects all phone calls to another number."
-msgstr ""
+msgstr "Telefono dei guztuak beste zenbaki batera bibideratzen ditu."
 
 #: ../plugins/phone/CallForwarding.qml:158
 msgid "Call forwarding status can’t be checked "
-msgstr ""
+msgstr "Ezin izan da dei birbidalketaren egoera arakatu "
 
 #: ../plugins/phone/CallForwarding.qml:166
 #, fuzzy
@@ -58,11 +58,11 @@ msgstr "Irteerako deientzat, erabili:"
 
 #: ../plugins/phone/CallForwarding.qml:175
 msgid "I’m on another call"
-msgstr ""
+msgstr "Beste dei batean nago"
 
 #: ../plugins/phone/CallForwarding.qml:186
 msgid "I don’t answer"
-msgstr ""
+msgstr "Ez dut erantzungo"
 
 #: ../plugins/phone/CallForwarding.qml:197
 #, fuzzy
@@ -71,7 +71,7 @@ msgstr "ModemManager ez dago erabilgarri"
 
 #: ../plugins/phone/CallForwarding.qml:227
 msgid "Contacts…"
-msgstr ""
+msgstr "Kontaktuak…"
 
 #: ../plugins/phone/CallForwarding.qml:240
 msgid "Cancel"
