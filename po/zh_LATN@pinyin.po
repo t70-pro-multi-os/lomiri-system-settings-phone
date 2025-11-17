@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-phone\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 16:30+0000\n"
-"PO-Revision-Date: 2025-11-11 13:51+0000\n"
+"PO-Revision-Date: 2025-11-20 10:51+0000\n"
 "Last-Translator: Wenwen Luo <wenwenluo130@gmail.com>\n"
 "Language-Team: Chinese (Simplified) <https://hosted.weblate.org/projects/"
 "lomiri/lomiri-system-settings-phone/zh_LATN@pinyin/>\n"
@@ -40,7 +40,7 @@ msgstr "电话转接"
 
 #: ../plugins/phone/CallForwarding.qml:131
 msgid "Forward every incoming call"
-msgstr ""
+msgstr "转接所有呼入电话"
 
 #: ../plugins/phone/CallForwarding.qml:146
 msgid "Redirects all phone calls to another number."
@@ -48,11 +48,11 @@ msgstr "将所有来电转接到另一个号码。"
 
 #: ../plugins/phone/CallForwarding.qml:158
 msgid "Call forwarding status can’t be checked "
-msgstr ""
+msgstr "电话转接状态未能核实 "
 
 #: ../plugins/phone/CallForwarding.qml:166
 msgid "Forward incoming calls when:"
-msgstr ""
+msgstr "当……转接来电："
 
 #: ../plugins/phone/CallForwarding.qml:175
 msgid "I’m on another call"
@@ -96,7 +96,7 @@ msgstr ""
 
 #: ../plugins/phone/CallForwarding.qml:305
 msgid "OK"
-msgstr ""
+msgstr "确认"
 
 #: ../plugins/phone/CallForwarding.qml:382
 msgid "All calls"
