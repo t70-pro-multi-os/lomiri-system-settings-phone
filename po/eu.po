@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-phone\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 16:30+0000\n"
-"PO-Revision-Date: 2025-10-22 23:02+0000\n"
+"PO-Revision-Date: 2025-12-25 03:39+0000\n"
 "Last-Translator: Joana R <git@joana.click>\n"
-"Language-Team: Basque <https://hosted.weblate.org/projects/lomiri/"
-"lomiri-system-settings-phone/eu/>\n"
+"Language-Team: Basque <https://hosted.weblate.org/projects/lomiri/lomiri-"
+"system-settings-phone/eu/>\n"
 "Language: eu\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.14-dev\n"
+"X-Generator: Weblate 5.15.1\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #. TRANSLATORS: This string will be truncated on smaller displays.
@@ -54,7 +54,7 @@ msgstr "Ezin izan da dei birbidalketaren egoera arakatu "
 #: ../plugins/phone/CallForwarding.qml:166
 #, fuzzy
 msgid "Forward incoming calls when:"
-msgstr "Irteerako deientzat, erabili:"
+msgstr "Berbidali deiak noiz:"
 
 #: ../plugins/phone/CallForwarding.qml:175
 msgid "I’m on another call"
@@ -65,9 +65,8 @@ msgid "I don’t answer"
 msgstr "Ez dut erantzungo"
 
 #: ../plugins/phone/CallForwarding.qml:197
-#, fuzzy
 msgid "My phone is unreachable"
-msgstr "ModemManager ez dago erabilgarri"
+msgstr "Nire telefonoa ez dago irisgarri"
 
 #: ../plugins/phone/CallForwarding.qml:227
 msgid "Contacts…"
@@ -82,18 +81,16 @@ msgid "Set"
 msgstr "Ezarri"
 
 #: ../plugins/phone/CallForwarding.qml:274
-#, fuzzy
 msgid "Please select a phone number"
-msgstr "Telefono-zenbakia"
+msgstr "Aukeratu telefono zenbaki bat mesedez"
 
 #: ../plugins/phone/CallForwarding.qml:283
-#, fuzzy
 msgid "Numbers"
-msgstr "zenbakiak"
+msgstr "Zenbakiak"
 
 #: ../plugins/phone/CallForwarding.qml:302
 msgid "Could not forward to this contact"
-msgstr ""
+msgstr "Ezin izan da kontaktu honi berbidali"
 
 #: ../plugins/phone/CallForwarding.qml:303
 msgid "Contact not associated with any phone number."
@@ -104,9 +101,8 @@ msgid "OK"
 msgstr "Ados"
 
 #: ../plugins/phone/CallForwarding.qml:382
-#, fuzzy
 msgid "All calls"
-msgstr "deiak"
+msgstr "Dei guztiak"
 
 #: ../plugins/phone/CallForwarding.qml:384
 #, fuzzy
@@ -151,7 +147,7 @@ msgstr "Azkenekoz %1(e)an deitua"
 
 #: ../plugins/phone/ServiceInfo.qml:119
 msgid "Call"
-msgstr "Deitu"
+msgstr "Deia"
 
 #. TRANSLATORS: %1 is the name of the (network) carrier
 #: ../plugins/phone/Services.qml:36 ../plugins/phone/SingleSim.qml:55
