@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-phone\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 16:30+0000\n"
-"PO-Revision-Date: 2026-01-25 17:49+0000\n"
+"PO-Revision-Date: 2026-01-25 18:03+0000\n"
 "Last-Translator: BoneNI <bounkirdni@gmail.com>\n"
 "Language-Team: Lao <https://hosted.weblate.org/projects/lomiri/lomiri-system-"
 "settings-phone/lo/>\n"
@@ -32,7 +32,7 @@ msgstr "ປ້ອນເບີໂທ"
 
 #: ../plugins/phone/CallForwardItem.qml:218
 msgid "Call forwarding can’t be changed right now."
-msgstr ""
+msgstr "ບໍ່ສາມາດປ່ຽນແປງການສົ່ງຕໍ່ສາຍໄດ້ໃນເວລານີ້."
 
 #: ../plugins/phone/CallForwarding.qml:45 ../plugins/phone/MultiSim.qml:54
 #: ../plugins/phone/NoSims.qml:28 ../plugins/phone/SingleSim.qml:42
@@ -49,7 +49,7 @@ msgstr "ປ່ຽນເສັ້ນທາງການໂທທັງໝົດໄ
 
 #: ../plugins/phone/CallForwarding.qml:158
 msgid "Call forwarding status can’t be checked "
-msgstr ""
+msgstr "ບໍ່ສາມາດກວດສອບສະຖານະການສົ່ງຕໍ່ສາຍໄດ້ "
 
 #: ../plugins/phone/CallForwarding.qml:166
 msgid "Forward incoming calls when:"
@@ -57,11 +57,11 @@ msgstr "ສົ່ງຕໍ່ສາຍໂທເຂົ້າເມື່ອ:"
 
 #: ../plugins/phone/CallForwarding.qml:175
 msgid "I’m on another call"
-msgstr ""
+msgstr "ຕິດສາຍອື່ນ"
 
 #: ../plugins/phone/CallForwarding.qml:186
 msgid "I don’t answer"
-msgstr ""
+msgstr "ບໍ່ຮັບສາຍ"
 
 #: ../plugins/phone/CallForwarding.qml:197
 msgid "My phone is unreachable"
@@ -69,7 +69,7 @@ msgstr "ໂທລະສັບຕິດຕໍ່ບໍ່ໄດ້"
 
 #: ../plugins/phone/CallForwarding.qml:227
 msgid "Contacts…"
-msgstr ""
+msgstr "ລາຍຊື່…"
 
 #: ../plugins/phone/CallForwarding.qml:240
 msgid "Cancel"
