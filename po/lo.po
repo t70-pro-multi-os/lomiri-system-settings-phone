@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-phone\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 16:30+0000\n"
-"PO-Revision-Date: 2026-01-10 11:04+0000\n"
+"PO-Revision-Date: 2026-01-25 15:46+0000\n"
 "Last-Translator: BoneNI <bounkirdni@gmail.com>\n"
 "Language-Team: Lao <https://hosted.weblate.org/projects/lomiri/lomiri-system-"
 "settings-phone/lo/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.15.1\n"
+"X-Generator: Weblate 5.16-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
 #. TRANSLATORS: This string will be truncated on smaller displays.
@@ -28,7 +28,7 @@ msgstr ""
 
 #: ../plugins/phone/CallForwardItem.qml:171
 msgid "Enter a number"
-msgstr ""
+msgstr "ປ້ອນເບີໂທ"
 
 #: ../plugins/phone/CallForwardItem.qml:218
 msgid "Call forwarding can’t be changed right now."
@@ -81,11 +81,11 @@ msgstr "ຕັ້ງຄ່າ"
 
 #: ../plugins/phone/CallForwarding.qml:274
 msgid "Please select a phone number"
-msgstr ""
+msgstr "ກະລຸນາເລືອກເບີໂທລະສັບ"
 
 #: ../plugins/phone/CallForwarding.qml:283
 msgid "Numbers"
-msgstr ""
+msgstr "ເບີໂທ"
 
 #: ../plugins/phone/CallForwarding.qml:302
 msgid "Could not forward to this contact"
