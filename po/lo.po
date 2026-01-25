@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-phone\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 16:30+0000\n"
-"PO-Revision-Date: 2026-01-25 15:46+0000\n"
+"PO-Revision-Date: 2026-01-25 16:48+0000\n"
 "Last-Translator: BoneNI <bounkirdni@gmail.com>\n"
 "Language-Team: Lao <https://hosted.weblate.org/projects/lomiri/lomiri-system-"
 "settings-phone/lo/>\n"
@@ -24,7 +24,7 @@ msgstr ""
 #: ../plugins/phone/CallForwardItem.qml:157
 #: ../plugins/phone/CallForwardItem.qml:202
 msgid "Forward to"
-msgstr ""
+msgstr "ສົ່ງຕໍ່ໄປຍັງ"
 
 #: ../plugins/phone/CallForwardItem.qml:171
 msgid "Enter a number"
@@ -37,15 +37,15 @@ msgstr ""
 #: ../plugins/phone/CallForwarding.qml:45 ../plugins/phone/MultiSim.qml:54
 #: ../plugins/phone/NoSims.qml:28 ../plugins/phone/SingleSim.qml:42
 msgid "Call forwarding"
-msgstr "ໂທສົ່ງຕໍ່"
+msgstr "ການສົ່ງຕໍ່ສາຍ"
 
 #: ../plugins/phone/CallForwarding.qml:131
 msgid "Forward every incoming call"
-msgstr ""
+msgstr "ສົ່ງຕໍ່ທຸກສາຍທີ່ໂທເຂົ້າ"
 
 #: ../plugins/phone/CallForwarding.qml:146
 msgid "Redirects all phone calls to another number."
-msgstr ""
+msgstr "ປ່ຽນເສັ້ນທາງການໂທທັງໝົດໄປຫາເບີອື່ນ."
 
 #: ../plugins/phone/CallForwarding.qml:158
 msgid "Call forwarding status can’t be checked "
@@ -53,7 +53,7 @@ msgstr ""
 
 #: ../plugins/phone/CallForwarding.qml:166
 msgid "Forward incoming calls when:"
-msgstr ""
+msgstr "ສົ່ງຕໍ່ສາຍໂທເຂົ້າເມື່ອ:"
 
 #: ../plugins/phone/CallForwarding.qml:175
 msgid "I’m on another call"
@@ -65,7 +65,7 @@ msgstr ""
 
 #: ../plugins/phone/CallForwarding.qml:197
 msgid "My phone is unreachable"
-msgstr ""
+msgstr "ໂທລະສັບຕິດຕໍ່ບໍ່ໄດ້"
 
 #: ../plugins/phone/CallForwarding.qml:227
 msgid "Contacts…"
@@ -89,11 +89,11 @@ msgstr "ເບີໂທ"
 
 #: ../plugins/phone/CallForwarding.qml:302
 msgid "Could not forward to this contact"
-msgstr ""
+msgstr "ບໍ່ສາມາດສົ່ງຕໍ່ໄປຫາລາຍຊື່ນີ້ໄດ້"
 
 #: ../plugins/phone/CallForwarding.qml:303
 msgid "Contact not associated with any phone number."
-msgstr ""
+msgstr "ລາຍຊື່ນີ້ບໍ່ມີເບີໂທລະສັບທີ່ກ່ຽວຂ້ອງ."
 
 #: ../plugins/phone/CallForwarding.qml:305
 msgid "OK"
@@ -101,11 +101,11 @@ msgstr "ຕົກລົງ"
 
 #: ../plugins/phone/CallForwarding.qml:382
 msgid "All calls"
-msgstr ""
+msgstr "ທຸກສາຍ"
 
 #: ../plugins/phone/CallForwarding.qml:384
 msgid "Some calls"
-msgstr ""
+msgstr "ບາງສາຍ"
 
 #: ../plugins/phone/CallForwarding.qml:386
 msgid "Off"
@@ -115,17 +115,18 @@ msgstr "ປິດ"
 #: ../plugins/phone/MultiSim.qml:42 ../plugins/phone/NoSims.qml:34
 #: ../plugins/phone/SingleSim.qml:34
 msgid "Call waiting"
-msgstr "ໂທລໍຖ້າ"
+msgstr "ສາຍຮຽກຊ້ອນ"
 
 #: ../plugins/phone/CallWaiting.qml:101
 msgid ""
 "Lets you answer or start a new call while on another call, and switch "
 "between them"
-msgstr "ໃຫ້ເຈົ້າຮັບສາຍ ຫຼື ເລີ່ມຕົ້ນມີການໂທໃຫມ່ໃນຂະນະທີ່ໂທກັບຄົນອື່ນ ແລະ ການສະຫຼັບລະຫວ່າງເຂົາເຈົ້າ"
+msgstr ""
+"ຊ່ວຍໃຫ້ເຈົ້າຮັບສາຍ ຫຼື ໂທອອກໃໝ່ໄດ້ໃນຂະນະທີ່ກຳລັງຕິດສາຍອື່ນຢູ່ ແລະ ສາມາດສລັບສາຍໄປມາໄດ້"
 
 #: ../plugins/phone/MultiSim.qml:67 ../plugins/phone/NoSims.qml:42
 msgid "Services"
-msgstr ""
+msgstr "ບໍລິການ"
 
 #: ../plugins/phone/PageComponent.qml:32
 msgid "Phone"
@@ -133,12 +134,12 @@ msgstr "ໂທລະສັບ"
 
 #: ../plugins/phone/PageComponent.qml:102
 msgid "Dialpad tones"
-msgstr "ສຽງປຸ່ມກົດໂທລະສັບ"
+msgstr "ສຽງແປ້ນໂທ"
 
 #: ../plugins/phone/ServiceInfo.qml:109
 #, qt-format
 msgid "Last called %1"
-msgstr ""
+msgstr "ໂທຫຼ້າສຸດເມື່ອ %1"
 
 #: ../plugins/phone/ServiceInfo.qml:119
 msgid "Call"
@@ -152,4 +153,4 @@ msgstr "ບໍລິການ %1"
 
 #: ../plugins/phone/SingleSim.qml:29
 msgid "SIM"
-msgstr "ຊີມ"
+msgstr "ຊິມ"
