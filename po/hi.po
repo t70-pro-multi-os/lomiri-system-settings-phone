@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-phone\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 16:30+0000\n"
-"PO-Revision-Date: 2026-02-10 04:08+0000\n"
+"PO-Revision-Date: 2026-02-18 16:09+0000\n"
 "Last-Translator: Satyaakam Goswami <satyaakam@gmail.com>\n"
 "Language-Team: Hindi <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings-phone/hi/>\n"
@@ -17,116 +17,120 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.16-dev\n"
+"X-Generator: Weblate 5.16.1-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #. TRANSLATORS: This string will be truncated on smaller displays.
 #: ../plugins/phone/CallForwardItem.qml:157
 #: ../plugins/phone/CallForwardItem.qml:202
 msgid "Forward to"
-msgstr ""
+msgstr "फ़ॉरवर्ड करें"
 
 #: ../plugins/phone/CallForwardItem.qml:171
 msgid "Enter a number"
-msgstr ""
+msgstr "नंबर डालें"
 
 #: ../plugins/phone/CallForwardItem.qml:218
 msgid "Call forwarding can’t be changed right now."
 msgstr ""
+"सॉलिड स्टेट्स प्रौद्योगिकी का उपयोग करके इस पृष्ठ को भाषांतरित करने में मदद करें।\n"
+"\n"
+"\"कॉल फॉरवर्डिंग वर्तमान में बदलना असंभव है।\""
 
 #: ../plugins/phone/CallForwarding.qml:45 ../plugins/phone/MultiSim.qml:54
 #: ../plugins/phone/NoSims.qml:28 ../plugins/phone/SingleSim.qml:42
 msgid "Call forwarding"
-msgstr ""
+msgstr "कॉल फ़ॉरवर्डिंग"
 
 #: ../plugins/phone/CallForwarding.qml:131
 msgid "Forward every incoming call"
-msgstr ""
+msgstr "हर आने वाली कॉल फ़ॉरवर्ड करें"
 
 #: ../plugins/phone/CallForwarding.qml:146
 msgid "Redirects all phone calls to another number."
-msgstr ""
+msgstr "सभी फ़ोन कॉल को दूसरे नंबर पर रीडायरेक्ट करता है।"
 
 #: ../plugins/phone/CallForwarding.qml:158
 msgid "Call forwarding status can’t be checked "
-msgstr ""
+msgstr "कॉल फॉरवर्डिंग स्टेटस चेक कर नहीं सकत "
 
 #: ../plugins/phone/CallForwarding.qml:166
 msgid "Forward incoming calls when:"
-msgstr ""
+msgstr "इनकमिंग कॉल फॉरवर्ड करें जब:"
 
 #: ../plugins/phone/CallForwarding.qml:175
 msgid "I’m on another call"
-msgstr ""
+msgstr "मैं दूसरी बात के लिए हूँ।"
 
 #: ../plugins/phone/CallForwarding.qml:186
 msgid "I don’t answer"
-msgstr ""
+msgstr "मैं जवाब नहीं दूंगा।"
 
 #: ../plugins/phone/CallForwarding.qml:197
 msgid "My phone is unreachable"
-msgstr ""
+msgstr "मेरा फ़ोन अनरीचेबल है"
 
 #: ../plugins/phone/CallForwarding.qml:227
 msgid "Contacts…"
-msgstr ""
+msgstr "संपर्क"
 
 #: ../plugins/phone/CallForwarding.qml:240
 msgid "Cancel"
-msgstr "रद्द"
+msgstr "રद्द"
 
 #: ../plugins/phone/CallForwarding.qml:253
 msgid "Set"
-msgstr ""
+msgstr "सेट करें"
 
 #: ../plugins/phone/CallForwarding.qml:274
 msgid "Please select a phone number"
-msgstr ""
+msgstr "कृपया एक फ़ोन नंबर चुनें"
 
 #: ../plugins/phone/CallForwarding.qml:283
 msgid "Numbers"
-msgstr ""
+msgstr "नंबर"
 
 #: ../plugins/phone/CallForwarding.qml:302
 msgid "Could not forward to this contact"
-msgstr ""
+msgstr "इस कॉन्टैक्ट को फॉरवर्ड नहीं किया जा सका"
 
 #: ../plugins/phone/CallForwarding.qml:303
 msgid "Contact not associated with any phone number."
-msgstr ""
+msgstr "कॉन्टैक्ट किसी भी फ़ोन नंबर से जुड़ा नहीं है।"
 
 #: ../plugins/phone/CallForwarding.qml:305
 msgid "OK"
-msgstr ""
+msgstr "मान लीजिए"
 
 #: ../plugins/phone/CallForwarding.qml:382
 msgid "All calls"
-msgstr ""
+msgstr "सभी कॉल"
 
 #: ../plugins/phone/CallForwarding.qml:384
-#, fuzzy
 msgid "Some calls"
-msgstr "फोन कॉल्स:"
+msgstr "कुछ कॉल"
 
 #: ../plugins/phone/CallForwarding.qml:386
 msgid "Off"
-msgstr ""
+msgstr "बंद"
 
 #: ../plugins/phone/CallWaiting.qml:31 ../plugins/phone/CallWaiting.qml:86
 #: ../plugins/phone/MultiSim.qml:42 ../plugins/phone/NoSims.qml:34
 #: ../plugins/phone/SingleSim.qml:34
 msgid "Call waiting"
-msgstr ""
+msgstr "कॉल वेटिंग"
 
 #: ../plugins/phone/CallWaiting.qml:101
 msgid ""
 "Lets you answer or start a new call while on another call, and switch "
 "between them"
 msgstr ""
+"आपको दूसरी कॉल पर रहते हुए जवाब देने या नई कॉल शुरू करने और उनके बीच स्विच करने की "
+"सुविधा देता है"
 
 #: ../plugins/phone/MultiSim.qml:67 ../plugins/phone/NoSims.qml:42
 msgid "Services"
-msgstr ""
+msgstr "सर्विसेज़"
 
 #: ../plugins/phone/PageComponent.qml:32
 msgid "Phone"
@@ -134,23 +138,23 @@ msgstr "फ़ोन"
 
 #: ../plugins/phone/PageComponent.qml:102
 msgid "Dialpad tones"
-msgstr ""
+msgstr "डायलपैड टोन"
 
 #: ../plugins/phone/ServiceInfo.qml:109
 #, qt-format
 msgid "Last called %1"
-msgstr ""
+msgstr "आखिरी कॉल %1"
 
 #: ../plugins/phone/ServiceInfo.qml:119
 msgid "Call"
-msgstr ""
+msgstr "कॉल"
 
 #. TRANSLATORS: %1 is the name of the (network) carrier
 #: ../plugins/phone/Services.qml:36 ../plugins/phone/SingleSim.qml:55
 #, qt-format
 msgid "%1 Services"
-msgstr ""
+msgstr "%1 सर्विसेज़"
 
 #: ../plugins/phone/SingleSim.qml:29
 msgid "SIM"
-msgstr ""
+msgstr "SIM"
