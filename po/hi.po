@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-phone\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 16:30+0000\n"
-"PO-Revision-Date: 2026-02-18 16:09+0000\n"
+"PO-Revision-Date: 2026-02-20 16:28+0000\n"
 "Last-Translator: Satyaakam Goswami <satyaakam@gmail.com>\n"
 "Language-Team: Hindi <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings-phone/hi/>\n"
@@ -32,10 +32,7 @@ msgstr "नंबर डालें"
 
 #: ../plugins/phone/CallForwardItem.qml:218
 msgid "Call forwarding can’t be changed right now."
-msgstr ""
-"सॉलिड स्टेट्स प्रौद्योगिकी का उपयोग करके इस पृष्ठ को भाषांतरित करने में मदद करें।\n"
-"\n"
-"\"कॉल फॉरवर्डिंग वर्तमान में बदलना असंभव है।\""
+msgstr "कॉल फॉरवर्डिंग को अभी बदला नहीं जा सकता।"
 
 #: ../plugins/phone/CallForwarding.qml:45 ../plugins/phone/MultiSim.qml:54
 #: ../plugins/phone/NoSims.qml:28 ../plugins/phone/SingleSim.qml:42
