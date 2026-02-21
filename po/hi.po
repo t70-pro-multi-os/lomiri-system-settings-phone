@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-phone\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 16:30+0000\n"
-"PO-Revision-Date: 2026-02-20 16:28+0000\n"
+"PO-Revision-Date: 2026-02-28 06:09+0000\n"
 "Last-Translator: Satyaakam Goswami <satyaakam@gmail.com>\n"
 "Language-Team: Hindi <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings-phone/hi/>\n"
@@ -57,11 +57,11 @@ msgstr "इनकमिंग कॉल फॉरवर्ड करें ज�
 
 #: ../plugins/phone/CallForwarding.qml:175
 msgid "I’m on another call"
-msgstr "मैं दूसरी बात के लिए हूँ।"
+msgstr "मैं दूसरी कॉल पर हूँ"
 
 #: ../plugins/phone/CallForwarding.qml:186
 msgid "I don’t answer"
-msgstr "मैं जवाब नहीं दूंगा।"
+msgstr "मैं जवाब नहीं देता"
 
 #: ../plugins/phone/CallForwarding.qml:197
 msgid "My phone is unreachable"
@@ -69,7 +69,7 @@ msgstr "मेरा फ़ोन अनरीचेबल है"
 
 #: ../plugins/phone/CallForwarding.qml:227
 msgid "Contacts…"
-msgstr "संपर्क"
+msgstr "संपर्क…"
 
 #: ../plugins/phone/CallForwarding.qml:240
 msgid "Cancel"
