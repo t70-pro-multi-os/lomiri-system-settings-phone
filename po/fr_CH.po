@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-phone\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 16:30+0000\n"
-"PO-Revision-Date: 2025-08-14 02:01+0000\n"
+"PO-Revision-Date: 2026-02-28 06:09+0000\n"
 "Last-Translator: Steve <steve.kueffer.ch@gmail.com>\n"
 "Language-Team: French (Switzerland) <https://hosted.weblate.org/projects/"
 "lomiri/lomiri-system-settings-phone/fr_CH/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.13-dev\n"
+"X-Generator: Weblate 5.16.1-dev\n"
 
 #. TRANSLATORS: This string will be truncated on smaller displays.
 #: ../plugins/phone/CallForwardItem.qml:157
@@ -71,9 +71,8 @@ msgid "Contacts…"
 msgstr ""
 
 #: ../plugins/phone/CallForwarding.qml:240
-#, fuzzy
 msgid "Cancel"
-msgstr "Cancel"
+msgstr "Annuler"
 
 #: ../plugins/phone/CallForwarding.qml:253
 msgid "Set"
@@ -97,7 +96,7 @@ msgstr ""
 
 #: ../plugins/phone/CallForwarding.qml:305
 msgid "OK"
-msgstr ""
+msgstr "OK"
 
 #: ../plugins/phone/CallForwarding.qml:382
 msgid "All calls"
