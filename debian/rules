@@ -3,15 +3,22 @@
 # Uncomment this to turn on verbose mode.
 #export DH_VERBOSE=1
 
-export HOME=$(CURDIR)/debian/tmp/test-home
+export DEB_BUILD_MAINT_OPTIONS = hardening=+all
+DPKG_EXPORT_BUILDFLAGS = 1
+include /usr/share/dpkg/buildflags.mk
+
+export TEST_HOME=$(CURDIR)/debian/tmp/test-home
 
 override_dh_auto_test:
-	mkdir -p $(HOME)
-	dh_auto_test
+	mkdir -p $(TEST_HOME)
+	HOME=$(TEST_HOME) dh_auto_test
 
 override_dh_auto_clean:
 	dh_auto_clean
-	rm -f $(HOME)
+	rm -f $(TEST_HOME)
 
 %:
 	dh $@
+
+get-orig-source:
+	uscan --noconf --force-download --rename --download-current-version --destdir=..

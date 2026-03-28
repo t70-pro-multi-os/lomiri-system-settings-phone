@@ -1,11 +1,79 @@
-Format: http://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
-Upstream-Name: ubuntu-system-settings-phone
-Upstream-Contact: UBports Developers <devs@ubports.com>
-Source: https://gitlab.com/ubports/core/lomiri-system-settings-phone
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: lomiri-system-settings-phone
+Upstream-Contact: UBports developers <devs@ubports.com>
+Source: https://gitlab.com/ubports/development/core/lomiri-system-settings-phone
 
-Files: *
-Copyright: 2012-2016 Canonical Ltd.
-           2021 UBports Foundation
+Files: AUTHORS
+ ChangeLog
+ CMakeLists.txt
+ cmake/QmlTest.cmake
+ .gitignore
+ plugins/phone/callForwardingUtils.js
+ plugins/phone/CMakeLists.txt
+ plugins/phone/phone.settings
+ plugins/phone/plugin/CMakeLists.txt
+ plugins/phone/settings-phone.svg
+ plugins/phone/sims.js
+ po/CMakeLists.txt
+ po/lomiri-system-settings-phone.pot
+ README.md
+Copyright: 2012-2016, Canonical Ltd.
+ 2021, UBports Foundation.
 License: GPL-3
- On Debian systems, the complete text of the GNU General
- Public License version 3 can be found in `/usr/share/common-licenses/GPL-3'.
+Comment:
+ Files contain no license header, assuming license and copyright
+ from code files in this project.
+
+Files: po/*.po
+Copyright: 2012-2016, Canonical Ltd.
+  2013-2015, Rosetta Contributors and Canonical Ltd.
+  2014, Icelandic translators of FOSS software
+  2021, UBports Foundation
+License: GPL-3
+Comment:
+ Some .po files contain no license hint, assuming license from code
+ files in this project.
+
+Files: plugins/phone/CallForwarding.qml
+ plugins/phone/CallForwardItem.qml
+ plugins/phone/CallWaiting.qml
+ plugins/phone/dateUtils.js
+ plugins/phone/KeyboardRectangle.qml
+ plugins/phone/MultiSim.qml
+ plugins/phone/NoSims.qml
+ plugins/phone/Ofono.qml
+ plugins/phone/PageComponent.qml
+ plugins/phone/plugin/phone-plugin.cpp
+ plugins/phone/plugin/phone-plugin.h
+ plugins/phone/ServiceInfo.qml
+ plugins/phone/Services.qml
+ plugins/phone/SingleSim.qml
+ plugins/phone/VCardParser.qml
+ po/extractsettingsinfo
+Copyright: 2012-2016, Canonical Ltd.
+License: GPL-3
+
+Files: plugins/phone/i18nd.js
+Copyright: 2021, UBports Foundation
+License: GPL-3
+
+Files: debian/*
+Copyright: 2021-2025, Guido Berhoerster <guido+debian@berhoerster.name>
+  2025, Mike Gabriel <mike.gabriel@das-netzwerkteam.de>
+License: GPL-3
+
+License: GPL-3
+ This program is free software: you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation, version 3 of the License.
+ .
+ This program is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ GNU General Public License for more details.
+ .
+ You should have received a copy of the GNU General Public License
+ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+ .
+ On Debian systems, the complete text of the GNU General Public License
+ can be found in `/usr/share/common-licenses/GPL-3'
