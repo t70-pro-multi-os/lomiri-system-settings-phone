@@ -1,7 +1,6 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
-Upstream-Name: lomiri-system-settings-phone
-Upstream-Contact: UBports developers <devs@ubports.com>
 Source: https://gitlab.com/ubports/development/core/lomiri-system-settings-phone
+Upstream-Name: lomiri-system-settings-phone
 
 Files: AUTHORS
  ChangeLog
