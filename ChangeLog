@@ -1,6 +1,208 @@
+2026-06-19 Mike Gabriel
+
+        * Release 1.3 (HEAD -> main, tag: 1.3)
+
+2026-05-30 Mike Gabriel
+
+        * Merge branch 'personal/jbicha/debian-sync-20260512' into 'main'
+          (7e1cc92)
+
+2026-05-27 Jeremy Bícha
+
+        * debian: Sync with Debian (539d906)
+
+2026-05-26 Hosted Weblate user 151872
+
+        * Translated using Weblate (Japanese) (305b337)
+
+2026-05-04 Alyaksandr Koshal
+
+        * Translated using Weblate (Belarusian) (e8ed466)
+
+2026-05-11 Walter Garcia-Fontes
+
+        * Translated using Weblate (Catalan) (571fea0)
+
+2026-04-24 Хмеляускас Александр (JasonWalt Bab@)
+
+        * Translated using Weblate (Basque) (4b556ed)
+
+2026-04-15 Alagirisamy Rengaraj
+
+        * Translated using Weblate (Tamil) (a54f6e4)
+
+2026-03-31 Mike Gabriel
+
+        * Merge branch
+          'personal/alteholz/sync-with-debian-lomiri-system-settings-phone'
+          into 'main' (7082fe8)
+
+2026-03-28 Thorsten Alteholz
+
+        * debian/: Sync packaging from salsa.debian.org. (a38da97)
+
+2026-03-06 Łukasz Pawłowski
+
+        * Translated using Weblate (Kashubian) (ceee237)
+
+2026-03-02 Jarlaxle Baenre
+
+        * Translated using Weblate (Spanish) (0c21035)
+
+2026-02-21 Satyaakam Goswami
+
+        * Translated using Weblate (Hindi) (6de3dd1)
+
+2026-02-26 Steve
+
+        * Translated using Weblate (French (Switzerland)) (9d49fe3)
+
+2026-02-20 Satyaakam Goswami
+
+        * Translated using Weblate (Hindi) (4c345ab)
+
+2026-02-14 Satyaakam Goswami
+
+        * Translated using Weblate (Hindi) (5618563)
+
+2026-02-09 Satyaakam Goswami
+
+        * Translated using Weblate (Hindi) (d220a7c)
+
+2026-01-25 BoneNI
+
+        * Translated using Weblate (Lao) (e8ed9a1)
+        * Translated using Weblate (Lao) (7974306)
+        * Translated using Weblate (Lao) (9d02db1)
+        * Translated using Weblate (Lao) (20306f6)
+        * Translated using Weblate (Lao) (73341f4)
+
+2026-01-10 BoneNI
+
+        * Translated using Weblate (Lao) (5e91b9b)
+
+2025-12-31 Purushotham N
+
+        * Translated using Weblate (Tamil) (4bb000f)
+
+2025-12-20 Vini Moraes
+
+        * Translated using Weblate (Portuguese (Brazil)) (7de9954)
+
+2025-12-20 Joana R
+
+        * Translated using Weblate (Basque) (78cfb8d)
+
+2025-11-26 phmqXPD
+
+        * Translated using Weblate (Vietnamese) (39182c9)
+
+2025-11-17 Wenwen Luo
+
+        * Translated using Weblate (Chinese (Simplified) (zh_LATN@pinyin))
+          (41ea14d)
+
+2025-11-11 Wenwen Luo
+
+        * Translated using Weblate (Chinese (Simplified) (zh_LATN@pinyin))
+          (583fd19)
+
+2025-10-17 Joana R
+
+        * Translated using Weblate (Basque) (893ec93)
+
+2025-10-08 Heimen Stoffels
+
+        * Translated using Weblate (Dutch) (9503385)
+
+2025-10-06 Joana R
+
+        * Translated using Weblate (Basque) (5a1863c)
+
+2025-09-21 Libre Fox
+
+        * Translated using Weblate (Ukrainian) (1524e97)
+
+2025-09-03 ButterflyOfFire
+
+        * Translated using Weblate (Kabyle) (047bd12)
+
+2025-09-02 Milo Ivir
+
+        * Translated using Weblate (Croatian) (bbe2e1d)
+
+2025-08-31 Niko
+
+        * Translated using Weblate (Serbian) (51db473)
+
+2025-08-10 Steve
+
+        * Translated using Weblate (French (Switzerland)) (cce0329)
+
+2025-08-11 Bảo Nam (Namm)
+
+        * Translated using Weblate (Vietnamese) (992c6a2)
+
+2025-08-11 phmqXPD
+
+        * Translated using Weblate (Vietnamese) (a1bb181)
+
+2025-08-11 Bảo Nam (Namm)
+
+        * Translated using Weblate (Vietnamese) (31f99d1)
+
+2025-08-07 Alagirisamy Rengaraj
+
+        * Translated using Weblate (Tamil) (5d158b8)
+
+2025-07-25 ButterflyOfFire
+
+        * Translated using Weblate (Kabyle) (f01f89e)
+
+2025-07-11 Alioc
+
+        * Translated using Weblate (Chinese (Simplified Han script))
+          (481a305)
+
+2025-07-16 phmqXPD
+
+        * Translated using Weblate (Vietnamese) (1e31850)
+
+2025-06-28 phmqXPD
+
+        * Translated using Weblate (Vietnamese) (d5c8b77)
+
+2025-06-27 Capsia Tech
+
+        * Translated using Weblate (Slovenian) (2b55c01)
+
+2025-05-22 Priit Jõerüüt
+
+        * Translated using Weblate (Estonian) (793aed8)
+
+2025-05-19 Ida Brenna
+
+        * Translated using Weblate (Norwegian Bokmål) (8a1bb0c)
+
+2025-05-18 Ida Brenna
+
+        * Translated using Weblate (Norwegian Bokmål) (b01df06)
+
+2025-05-12 Priit Jõerüüt
+
+        * Translated using Weblate (Estonian) (ee7905a)
+
+2025-05-06 Priit Jõerüüt
+
+        * Translated using Weblate (Estonian) (ca39be9)
+
+2025-05-04 Priit Jõerüüt
+
+        * Translated using Weblate (Estonian) (a6174c7)
+
 2025-05-02 Mike Gabriel
 
-        * Release 1.2 (HEAD -> main, tag: 1.2)
+        * Release 1.2 (07c852c) (tag: 1.2)
 
 2025-04-03 Valery Levanchuk
 
