@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-phone\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 16:30+0000\n"
-"PO-Revision-Date: 2026-09-06 12:12+0000\n"
+"PO-Revision-Date: 2026-09-12 03:35+0000\n"
 "Last-Translator: Alagirisamy Rengaraj <radhaalagirisamy@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings-phone/ta/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.9.1.dev0\n"
+"X-Generator: Weblate 2026.10.dev0\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
 #. TRANSLATORS: This string will be truncated on smaller displays.
@@ -28,7 +28,7 @@ msgstr "முன்னனுப்பு இங்கே"
 
 #: ../plugins/phone/CallForwardItem.qml:171
 msgid "Enter a number"
-msgstr "எண்ணை உள்ளிடுக"
+msgstr "ஒரு எண்ணை உள்ளிடு"
 
 #: ../plugins/phone/CallForwardItem.qml:218
 msgid "Call forwarding can’t be changed right now."
@@ -81,7 +81,7 @@ msgstr "அமைக்க"
 
 #: ../plugins/phone/CallForwarding.qml:274
 msgid "Please select a phone number"
-msgstr "ஒரு தொலைபேசி எண்ணைத் தேர்வு செய்க"
+msgstr "ஒரு தொலைபேசி எண்ணைத் தேர்ந்தெடு"
 
 #: ../plugins/phone/CallForwarding.qml:283
 msgid "Numbers"
