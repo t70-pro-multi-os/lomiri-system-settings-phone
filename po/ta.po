@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-phone\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 16:30+0000\n"
-"PO-Revision-Date: 2026-09-12 03:35+0000\n"
+"PO-Revision-Date: 2026-09-15 09:53+0000\n"
 "Last-Translator: Alagirisamy Rengaraj <radhaalagirisamy@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings-phone/ta/>\n"
@@ -24,11 +24,11 @@ msgstr ""
 #: ../plugins/phone/CallForwardItem.qml:157
 #: ../plugins/phone/CallForwardItem.qml:202
 msgid "Forward to"
-msgstr "முன்னனுப்பு இங்கே"
+msgstr "இதற்கு முன்னனுப்பு"
 
 #: ../plugins/phone/CallForwardItem.qml:171
 msgid "Enter a number"
-msgstr "ஒரு எண்ணை உள்ளிடு"
+msgstr "எண்ணை உள்ளிடுக"
 
 #: ../plugins/phone/CallForwardItem.qml:218
 msgid "Call forwarding can’t be changed right now."
@@ -41,11 +41,11 @@ msgstr "அழைப்பு முன்னனுப்பப்படுக�
 
 #: ../plugins/phone/CallForwarding.qml:131
 msgid "Forward every incoming call"
-msgstr "ஒவ்வொரு உள்வரும் அழைப்பையும் முன்னனுப்பு"
+msgstr "உள்வரும் ஒவ்வொரு அழைப்பையும் முன்னனுப்பு"
 
 #: ../plugins/phone/CallForwarding.qml:146
 msgid "Redirects all phone calls to another number."
-msgstr "எல்லா அழைப்புகளையும் மற்றொரு எண்ணிற்கு வழிமாற்றுக."
+msgstr "அனைத்து அழைப்புகளையும் மற்றொரு எண்ணிற்கு திருப்பிவிடுகிறது."
 
 #: ../plugins/phone/CallForwarding.qml:158
 msgid "Call forwarding status can’t be checked "
@@ -53,7 +53,7 @@ msgstr "அழைப்பு பகிர்தல் நிலையை சர
 
 #: ../plugins/phone/CallForwarding.qml:166
 msgid "Forward incoming calls when:"
-msgstr "உள்வரும் அழைப்பை எப்பொழுது முன்னனுப்புக:"
+msgstr "உள்வரும் அழைப்புகளை எப்பொழுது முன்னனுப்ப வேண்டும்:"
 
 #: ../plugins/phone/CallForwarding.qml:175
 msgid "I’m on another call"
@@ -65,7 +65,7 @@ msgstr "நான் பதிலளிக்கவில்லை"
 
 #: ../plugins/phone/CallForwarding.qml:197
 msgid "My phone is unreachable"
-msgstr "எனது தொலைபேசி தொடர்பிலில்லை"
+msgstr "எனது தொலைபேசி தொடர்பு கொள்ளை இயலாது"
 
 #: ../plugins/phone/CallForwarding.qml:227
 msgid "Contacts…"
@@ -77,7 +77,7 @@ msgstr "தவிர்க்க"
 
 #: ../plugins/phone/CallForwarding.qml:253
 msgid "Set"
-msgstr "அமைக்க"
+msgstr "அமை"
 
 #: ../plugins/phone/CallForwarding.qml:274
 msgid "Please select a phone number"
@@ -89,11 +89,11 @@ msgstr "எண்கள்"
 
 #: ../plugins/phone/CallForwarding.qml:302
 msgid "Could not forward to this contact"
-msgstr "இந்தத் தொடர்பை முன்னனுப்ப முடியவில்லை"
+msgstr "இந்தத் தொடர்புக்கு முன்னனுப்ப இயலவில்லை"
 
 #: ../plugins/phone/CallForwarding.qml:303
 msgid "Contact not associated with any phone number."
-msgstr "இந்தத் தொடர்புடன் சேர்ந்த தொலைபேசி எண் எதுவுமில்லை."
+msgstr "இந்தத் தொடர்பு எந்ததொலைபேசி எண்ணுடனும் தொடர்பில் இல்லை."
 
 #: ../plugins/phone/CallForwarding.qml:305
 msgid "OK"
@@ -122,8 +122,8 @@ msgid ""
 "Lets you answer or start a new call while on another call, and switch "
 "between them"
 msgstr ""
-"உங்களை பதிலளிக்க அல்லது மற்றொரு அழைப்பிலிருக்கும்பொழுது புதிய அழைப்பை உருவாக்கி, "
-"அவ்விரண்டிற்குமிடையில் மாற்றவைக்கும்"
+"மற்றொரு அழைப்பிலிருக்கும்பொழுது, உங்களை பதிலளிக்க அல்லது புதிய அழைப்பை துவக்கி, "
+"அவற்றுக்கிடையில் மாறிக்கொள்ள அனுமதிக்கிறது"
 
 #: ../plugins/phone/MultiSim.qml:67 ../plugins/phone/NoSims.qml:42
 msgid "Services"
@@ -135,12 +135,12 @@ msgstr "தொலைபேசி"
 
 #: ../plugins/phone/PageComponent.qml:102
 msgid "Dialpad tones"
-msgstr "அழைப்புத்தளத்தின் ஒளிகள்"
+msgstr "விசைதட்டின் ஒலிகள்"
 
 #: ../plugins/phone/ServiceInfo.qml:109
 #, qt-format
 msgid "Last called %1"
-msgstr "கடைசி அழைப்பு %1"
+msgstr "கடைசியாக அழைத்தது %1"
 
 #: ../plugins/phone/ServiceInfo.qml:119
 msgid "Call"
