@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-phone\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 16:30+0000\n"
-"PO-Revision-Date: 2026-09-15 09:53+0000\n"
+"PO-Revision-Date: 2026-09-17 06:57+0000\n"
 "Last-Translator: Alagirisamy Rengaraj <radhaalagirisamy@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings-phone/ta/>\n"
@@ -28,7 +28,7 @@ msgstr "இதற்கு முன்னனுப்பு"
 
 #: ../plugins/phone/CallForwardItem.qml:171
 msgid "Enter a number"
-msgstr "எண்ணை உள்ளிடுக"
+msgstr "ஒரு எண்ணை உள்ளிடு"
 
 #: ../plugins/phone/CallForwardItem.qml:218
 msgid "Call forwarding can’t be changed right now."
@@ -65,7 +65,7 @@ msgstr "நான் பதிலளிக்கவில்லை"
 
 #: ../plugins/phone/CallForwarding.qml:197
 msgid "My phone is unreachable"
-msgstr "எனது தொலைபேசி தொடர்பு கொள்ளை இயலாது"
+msgstr "எனது அலைபேசியை தொடர்பு கொள்ள இயலாது"
 
 #: ../plugins/phone/CallForwarding.qml:227
 msgid "Contacts…"
@@ -89,11 +89,11 @@ msgstr "எண்கள்"
 
 #: ../plugins/phone/CallForwarding.qml:302
 msgid "Could not forward to this contact"
-msgstr "இந்தத் தொடர்புக்கு முன்னனுப்ப இயலவில்லை"
+msgstr "இந்தத் தொடர்புக்கு முன்னனுப்ப இயலாது"
 
 #: ../plugins/phone/CallForwarding.qml:303
 msgid "Contact not associated with any phone number."
-msgstr "இந்தத் தொடர்பு எந்ததொலைபேசி எண்ணுடனும் தொடர்பில் இல்லை."
+msgstr "தொடர்பு எந்ததொலைபேசி எண்ணுடனும் தொடர்புடையது இல்லை."
 
 #: ../plugins/phone/CallForwarding.qml:305
 msgid "OK"
@@ -144,7 +144,7 @@ msgstr "கடைசியாக அழைத்தது %1"
 
 #: ../plugins/phone/ServiceInfo.qml:119
 msgid "Call"
-msgstr "அழை"
+msgstr "அழைப்பு"
 
 #. TRANSLATORS: %1 is the name of the (network) carrier
 #: ../plugins/phone/Services.qml:36 ../plugins/phone/SingleSim.qml:55
