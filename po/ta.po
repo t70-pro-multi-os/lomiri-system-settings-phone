@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-phone\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 16:30+0000\n"
-"PO-Revision-Date: 2026-09-18 10:10+0000\n"
+"PO-Revision-Date: 2026-09-21 16:22+0000\n"
 "Last-Translator: Alagirisamy Rengaraj <radhaalagirisamy@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings-phone/ta/>\n"
@@ -32,7 +32,7 @@ msgstr "ஒரு எண்ணை உள்ளிடு"
 
 #: ../plugins/phone/CallForwardItem.qml:218
 msgid "Call forwarding can’t be changed right now."
-msgstr "கால் பகிர்தலை இப்போது மாற்ற முடியாது."
+msgstr "அழைப்பு பகிர்தலை இப்போது மாற்ற முடியாது."
 
 #: ../plugins/phone/CallForwarding.qml:45 ../plugins/phone/MultiSim.qml:54
 #: ../plugins/phone/NoSims.qml:28 ../plugins/phone/SingleSim.qml:42
@@ -73,7 +73,7 @@ msgstr "தொடர்புகள்…"
 
 #: ../plugins/phone/CallForwarding.qml:240
 msgid "Cancel"
-msgstr "தவிர்"
+msgstr "தவிர்க்க"
 
 #: ../plugins/phone/CallForwarding.qml:253
 msgid "Set"
