@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-phone\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 16:30+0000\n"
-"PO-Revision-Date: 2026-09-22 20:10+0000\n"
+"PO-Revision-Date: 2026-09-30 16:51+0000\n"
 "Last-Translator: Alagirisamy Rengaraj <radhaalagirisamy@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings-phone/ta/>\n"
@@ -73,7 +73,7 @@ msgstr "தொடர்புகள்…"
 
 #: ../plugins/phone/CallForwarding.qml:240
 msgid "Cancel"
-msgstr "தவிர்க்க"
+msgstr "நீக்கு"
 
 #: ../plugins/phone/CallForwarding.qml:253
 msgid "Set"
@@ -135,7 +135,7 @@ msgstr "தொலைபேசி"
 
 #: ../plugins/phone/PageComponent.qml:102
 msgid "Dialpad tones"
-msgstr "விசைதட்டின் ஒலிகள்"
+msgstr "அழைப்புத்தள ஒலிகள்"
 
 #: ../plugins/phone/ServiceInfo.qml:109
 #, qt-format
