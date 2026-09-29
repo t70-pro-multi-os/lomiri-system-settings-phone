@@ -8,9 +8,8 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-phone\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 16:30+0000\n"
-"PO-Revision-Date: 2026-05-01 16:09+0000\n"
-"Last-Translator: \"Хмеляускас Александр (JasonWalt Bab@)\" "
-"<mardimusa8@gmail.com>\n"
+"PO-Revision-Date: 2026-09-30 16:51+0000\n"
+"Last-Translator: aimar orbe <aimar.orbe@ehu.eus>\n"
 "Language-Team: Basque <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings-phone/eu/>\n"
 "Language: eu\n"
@@ -18,18 +17,18 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.17.1\n"
+"X-Generator: Weblate 2026.10.dev0\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #. TRANSLATORS: This string will be truncated on smaller displays.
 #: ../plugins/phone/CallForwardItem.qml:157
 #: ../plugins/phone/CallForwardItem.qml:202
 msgid "Forward to"
-msgstr "Birbidali hona:"
+msgstr "Hona birbidali"
 
 #: ../plugins/phone/CallForwardItem.qml:171
 msgid "Enter a number"
-msgstr "Sartu zenbakia"
+msgstr "Sartu zenbaki bat"
 
 #: ../plugins/phone/CallForwardItem.qml:218
 msgid "Call forwarding can’t be changed right now."
@@ -53,9 +52,8 @@ msgid "Call forwarding status can’t be checked "
 msgstr "Ezin izan da dei birbidalketaren egoera arakatu "
 
 #: ../plugins/phone/CallForwarding.qml:166
-#, fuzzy
 msgid "Forward incoming calls when:"
-msgstr "Berbidali deiak noiz:"
+msgstr "Sarrerako deiak desbideratu, baldin eta:"
 
 #: ../plugins/phone/CallForwarding.qml:175
 msgid "I’m on another call"
@@ -83,7 +81,7 @@ msgstr "Ezarri"
 
 #: ../plugins/phone/CallForwarding.qml:274
 msgid "Please select a phone number"
-msgstr "Aukeratu telefono zenbaki bat mesedez"
+msgstr "Telefono zenbakia aukeratu"
 
 #: ../plugins/phone/CallForwarding.qml:283
 msgid "Numbers"
@@ -94,9 +92,8 @@ msgid "Could not forward to this contact"
 msgstr "Ezin izan da kontaktu honi berbidali"
 
 #: ../plugins/phone/CallForwarding.qml:303
-#, fuzzy
 msgid "Contact not associated with any phone number."
-msgstr "Kontaktua ez inolako telefono zenbakiarekin lotuta."
+msgstr "Kontaktua ez dago telefono-zenbaki bati lotuta."
 
 #: ../plugins/phone/CallForwarding.qml:305
 msgid "OK"
@@ -107,9 +104,8 @@ msgid "All calls"
 msgstr "Dei guztiak"
 
 #: ../plugins/phone/CallForwarding.qml:384
-#, fuzzy
 msgid "Some calls"
-msgstr "Telefono deiak:"
+msgstr "Dei batzuk"
 
 #: ../plugins/phone/CallForwarding.qml:386
 msgid "Off"
@@ -138,9 +134,8 @@ msgid "Phone"
 msgstr "Telefonoa"
 
 #: ../plugins/phone/PageComponent.qml:102
-#, fuzzy
 msgid "Dialpad tones"
-msgstr "Markatze-teklatuaren soinuak"
+msgstr "Markaketa-tonuak"
 
 #: ../plugins/phone/ServiceInfo.qml:109
 #, qt-format
