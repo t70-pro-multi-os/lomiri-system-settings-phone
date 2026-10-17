@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-phone\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 16:30+0000\n"
-"PO-Revision-Date: 2026-10-12 20:08+0000\n"
+"PO-Revision-Date: 2026-10-19 09:24+0000\n"
 "Last-Translator: Alagirisamy Rengaraj "
 "<ahalyachinnasamy1967@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -74,11 +74,11 @@ msgstr "தொடர்புகள்…"
 
 #: ../plugins/phone/CallForwarding.qml:240
 msgid "Cancel"
-msgstr "தவிர்க்க"
+msgstr "நீக்கவும்"
 
 #: ../plugins/phone/CallForwarding.qml:253
 msgid "Set"
-msgstr "அமை"
+msgstr "அமைக்கவும்"
 
 #: ../plugins/phone/CallForwarding.qml:274
 msgid "Please select a phone number"
