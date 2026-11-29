@@ -4,6 +4,7 @@ set(QML_SOURCES
     CallForwarding.qml
     CallForwardItem.qml
     CallWaiting.qml
+    CallsSection.qml
     KeyboardRectangle.qml
     MultiSim.qml
     NoSims.qml

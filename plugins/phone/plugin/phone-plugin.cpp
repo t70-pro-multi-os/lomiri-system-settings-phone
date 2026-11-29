@@ -52,21 +52,10 @@ PhoneItem::PhoneItem(const QVariantMap &staticData, QObject *parent):
         }
     }
 
-    bool supportedDevice(false);
-
-    QDBusInterface m_NetStatusPropertiesIface(
-            "com.lomiri.connectivity1",
-            "/com/lomiri/connectivity1/NetworkingStatus",
-            "org.freedesktop.DBus.Properties",
-            QDBusConnection::sessionBus());
-    QDBusPendingReply<QVariant> modemReply = m_NetStatusPropertiesIface.call(
-        "Get", "com.lomiri.connectivity1.NetworkingStatus", "ModemAvailable");
-    modemReply.waitForFinished();
-    if (modemReply.isValid()) {
-        supportedDevice = modemReply.argumentAt<0>().toBool();
-    }
-
-    setVisibility(supportedDevice);
+    // Calls are a section of the Cellular page (CallsSection.qml), for each
+    // SIM, as Android has them; the Phone page stays for links to it
+    // (settings:///system/phone) but is not in the list.
+    setVisibility(false);
 }
 
 void PhoneItem::setVisibility(bool visible)

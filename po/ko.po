@@ -181,3 +181,6 @@ msgstr "심 (SIM) 카드"
 
 #~ msgid "numbers"
 #~ msgstr "숫자"
+
+msgid "Calls"
+msgstr "통화"
