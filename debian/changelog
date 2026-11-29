@@ -1,3 +1,11 @@
+lomiri-system-settings-phone (1.3+t70pro2) unstable; urgency=medium
+
+  * Korean: call forwarding (fuzzy and untranslated), call times and the
+    search keywords translated; the status error message made one literal
+    so that its translation is found.
+
+ -- lexia lim <limlexia@gmail.com>  Sun, 29 Nov 2026 23:50:00 +0900
+
 lomiri-system-settings-phone (1.3+t70pro1) unstable; urgency=medium
 
   * Calls are a section of the Cellular page for each SIM (CallsSection.qml,

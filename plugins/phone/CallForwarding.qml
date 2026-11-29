@@ -156,8 +156,8 @@ ItemPage {
                 width: parent.width
                 wrapMode: Text.WordWrap
                 visible: false
-                text: I18nd.tr("Call forwarding status can’t be checked " +
-                              "now. Try again later.")
+                // One literal: xgettext does not join "a" + "b".
+                text: I18nd.tr("Call forwarding status can’t be checked now. Try again later.")
                 color: theme.palette.normal.negative
                 horizontalAlignment: Text.AlignHCenter
             }

@@ -24,7 +24,7 @@ msgstr ""
 #: ../plugins/phone/CallForwardItem.qml:157
 #: ../plugins/phone/CallForwardItem.qml:202
 msgid "Forward to"
-msgstr "전달"
+msgstr "전환할 번호"
 
 #: ../plugins/phone/CallForwardItem.qml:171
 msgid "Enter a number"
@@ -32,7 +32,7 @@ msgstr "번호를 입력하세요"
 
 #: ../plugins/phone/CallForwardItem.qml:218
 msgid "Call forwarding can’t be changed right now."
-msgstr ""
+msgstr "지금은 착신전환을 변경할 수 없습니다."
 
 #: ../plugins/phone/CallForwarding.qml:45 ../plugins/phone/MultiSim.qml:54
 #: ../plugins/phone/NoSims.qml:28 ../plugins/phone/SingleSim.qml:42
@@ -41,37 +41,31 @@ msgstr "착신전환"
 
 #: ../plugins/phone/CallForwarding.qml:131
 msgid "Forward every incoming call"
-msgstr ""
+msgstr "항상 착신전환"
 
 #: ../plugins/phone/CallForwarding.qml:146
 msgid "Redirects all phone calls to another number."
-msgstr ""
-
-#: ../plugins/phone/CallForwarding.qml:158
-msgid "Call forwarding status can’t be checked "
-msgstr ""
+msgstr "걸려 오는 모든 전화를 다른 번호로 돌립니다."
 
 #: ../plugins/phone/CallForwarding.qml:166
-#, fuzzy
 msgid "Forward incoming calls when:"
-msgstr "전화를 걸 때 사용할 심 카드:"
+msgstr "다음 경우에 착신전환:"
 
 #: ../plugins/phone/CallForwarding.qml:175
 msgid "I’m on another call"
-msgstr ""
+msgstr "통화 중일 때"
 
 #: ../plugins/phone/CallForwarding.qml:186
 msgid "I don’t answer"
-msgstr ""
+msgstr "응답이 없을 때"
 
 #: ../plugins/phone/CallForwarding.qml:197
-#, fuzzy
 msgid "My phone is unreachable"
-msgstr "모뎀 관리자를 사용할 수 없습니다."
+msgstr "연결할 수 없을 때"
 
 #: ../plugins/phone/CallForwarding.qml:227
 msgid "Contacts…"
-msgstr ""
+msgstr "연락처…"
 
 #: ../plugins/phone/CallForwarding.qml:240
 msgid "Cancel"
@@ -91,29 +85,27 @@ msgstr "번호"
 
 #: ../plugins/phone/CallForwarding.qml:302
 msgid "Could not forward to this contact"
-msgstr ""
+msgstr "이 연락처로 착신전환할 수 없습니다"
 
 #: ../plugins/phone/CallForwarding.qml:303
 msgid "Contact not associated with any phone number."
-msgstr ""
+msgstr "이 연락처에 전화번호가 없습니다."
 
 #: ../plugins/phone/CallForwarding.qml:305
 msgid "OK"
 msgstr "확인"
 
 #: ../plugins/phone/CallForwarding.qml:382
-#, fuzzy
 msgid "All calls"
-msgstr "통화"
+msgstr "모든 전화"
 
 #: ../plugins/phone/CallForwarding.qml:384
-#, fuzzy
 msgid "Some calls"
-msgstr "전화 통화:"
+msgstr "일부 전화"
 
 #: ../plugins/phone/CallForwarding.qml:386
 msgid "Off"
-msgstr "끄기"
+msgstr "꺼짐"
 
 #: ../plugins/phone/CallWaiting.qml:31 ../plugins/phone/CallWaiting.qml:86
 #: ../plugins/phone/MultiSim.qml:42 ../plugins/phone/NoSims.qml:34
@@ -125,7 +117,7 @@ msgstr "통화 대기"
 msgid ""
 "Lets you answer or start a new call while on another call, and switch "
 "between them"
-msgstr "통화 중에 다른 통화를 걸거나 받고, 통화 간 전환을 할 수 있도록 합니다."
+msgstr "통화 중에 다른 전화를 받거나 걸고, 두 통화를 오갈 수 있습니다"
 
 #: ../plugins/phone/MultiSim.qml:67 ../plugins/phone/NoSims.qml:42
 msgid "Services"
@@ -133,11 +125,11 @@ msgstr "서비스"
 
 #: ../plugins/phone/PageComponent.qml:32
 msgid "Phone"
-msgstr "휴대전화"
+msgstr "전화"
 
 #: ../plugins/phone/PageComponent.qml:102
 msgid "Dialpad tones"
-msgstr "다이얼 소리"
+msgstr "다이얼패드 소리"
 
 #: ../plugins/phone/ServiceInfo.qml:109
 #, qt-format
@@ -146,7 +138,7 @@ msgstr "마지막 통화 %1"
 
 #: ../plugins/phone/ServiceInfo.qml:119
 msgid "Call"
-msgstr "전화"
+msgstr "전화 걸기"
 
 #. TRANSLATORS: %1 is the name of the (network) carrier
 #: ../plugins/phone/Services.qml:36 ../plugins/phone/SingleSim.qml:55
@@ -156,31 +148,74 @@ msgstr "%1 서비스"
 
 #: ../plugins/phone/SingleSim.qml:29
 msgid "SIM"
-msgstr "심 (SIM) 카드"
-
-#~ msgid "phone"
-#~ msgstr "휴대 전화"
-
-#~ msgid "services"
-#~ msgstr "서비스"
-
-#~ msgid "forwarding"
-#~ msgstr "포워딩"
-
-#~ msgid "waiting"
-#~ msgstr "대기"
-
-#~ msgid "call"
-#~ msgstr "통화"
-
-#~ msgid "dialpad"
-#~ msgstr "다이얼패드"
-
-#~ msgid "shortcuts"
-#~ msgstr "바로 가기"
-
-#~ msgid "numbers"
-#~ msgstr "숫자"
+msgstr "SIM"
 
 msgid "Calls"
 msgstr "통화"
+
+#: plugins/phone/CallForwarding.qml:160
+msgid "Call forwarding status can’t be checked now. Try again later."
+msgstr "지금은 착신전환 상태를 확인할 수 없습니다. 나중에 다시 시도하세요."
+
+#: plugins/phone/dateUtils.js:43
+msgid "Today"
+msgstr "오늘"
+
+#: plugins/phone/dateUtils.js:45
+msgid "Yesterday"
+msgstr "어제"
+
+#: plugins/phone/dateUtils.js:63
+msgid "%1 hour"
+msgid_plural "%1 hours"
+msgstr[0] "%1시간"
+
+#: plugins/phone/dateUtils.js:65
+msgid "%1 min"
+msgid_plural "%1 mins"
+msgstr[0] "%1분"
+
+#: plugins/phone/dateUtils.js:67
+msgid "%1 sec"
+msgid_plural "%1 secs"
+msgstr[0] "%1초"
+
+#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
+#: plugins/phone/phone.settings
+msgid "phone"
+msgstr "전화"
+
+#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
+#: plugins/phone/phone.settings
+msgid "services"
+msgstr "서비스"
+
+#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
+#: plugins/phone/phone.settings
+msgid "forwarding"
+msgstr "착신전환"
+
+#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
+#: plugins/phone/phone.settings
+msgid "waiting"
+msgstr "대기"
+
+#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
+#: plugins/phone/phone.settings
+msgid "call"
+msgstr "통화"
+
+#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
+#: plugins/phone/phone.settings
+msgid "dialpad"
+msgstr "다이얼패드"
+
+#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
+#: plugins/phone/phone.settings
+msgid "shortcuts"
+msgstr "바로 가기"
+
+#. TRANSLATORS: This is a keyword or name for the phone plugin which is used while searching
+#: plugins/phone/phone.settings
+msgid "numbers"
+msgstr "번호"
